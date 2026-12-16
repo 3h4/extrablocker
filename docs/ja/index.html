@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ja" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="フィードは、あなたがやめられないように作られています。Extra Blocker は寝る時間になるとそれを閉じます。コンピュータ全体で、すべてのブラウザで、ほかのアプリに組み込まれたものでも。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/ja/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="夜を取り戻そう。Extra Blocker は寝る時間になると、コンピュータ全体でフィードを閉じます。">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="夜を取り戻そう。Extra Blocker は寝る時間になると、コンピュータ全体でフィードを閉じます。">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=96d9218b7899">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://3h4.github.io/extrablocker/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/ja/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=95880f5c2820" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="サイト">
+      <a class="hide-small" href="documentation.html">ドキュメント</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>日本語</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li></ul></details>
+      <a class="btn btn-small" href="#install">インストール</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1><span class="moonlit">夜を</span><span class="gold">取り戻そう。</span></h1>
+      <p class="lead">動画を一本だけ見るつもりが、もう真夜中を過ぎています。Extra Blocker なら、パソコン全体で Facebook、Instagram、TikTok、YouTube、X、LinkedIn などのフィードをブロックできます。 <span class="tagline">依存を生むアルゴリズムから、あなたの注意力を守る。</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>無料でインストール</a>
+        <a class="btn btn-ghost" href="#a-night">しくみを見る</a>
+      </div>
+      <p class="free">Mac、Windows、Linux 向けのオープンソース</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> 日の出までスクロール</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">やめるのがこんなに難しい理由</p>
+      <h2 id="why">あなたのせいではありません。<br>設計のせいです。</h2>
+      <p class="intro">たばこ会社は何十年も、たばこに依存性があると知りながら売り続けました。Facebook の初代社長ショーン・パーカーは、Facebook とその後に続いたアプリが、人間の心理の弱点を突いて、あなたの時間と注意をできるだけ多く奪うように作られたと語っています。彼によれば、作り手たちはそれを分かったうえで、それでもやったのです。 <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">お金は広告から来ています。2025年のMetaの売上<b>2010億ドル</b>のうち、<b>1960億ドル</b>が広告でした。YouTubeは広告とサブスクリプションで<b>600億ドル</b>以上を稼ぎました。あなたが長くとどまるほど、多くの広告を見せられます。 <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>無限スクロール</h3>
+        <p>フィードに終わりはなく、自然にやめられる場所がありません。無限スクロールの発明者は<a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">今ではそれをなくしたいと考えています</a>。</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>自動再生</h3>
+        <p>やめようと決める前に、次の動画がもう始まっています。</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>通知</h3>
+        <p>音や赤い数字が、ちょうど寝ようとしたときにあなたを引き戻します。</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>おすすめの仕組み</h3>
+        <p>見た動画からアルゴリズムが学習します。新しいおすすめが出るたびに、見続ける理由が一つ増えます。 <strong class="hook-end">もう抜け出せません。クリックするたびにアルゴリズムは学習します。</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>たばこ会社が責任を問われるまで何十年もかかりました。テック企業については、それが始まっています。</p>
+      <p>2026年2月、欧州委員会は、無限スクロール、自動再生、通知などを含む TikTok の依存性のある設計が、EU のデジタルサービス法に違反するという暫定的な見解を示しました。TikTok はこれを否定しています。 <a class="src" href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">欧州委員会</a></p>
+      <p>2026年3月、ロサンゼルスの陪審は、Meta と YouTube がプラットフォームの設計または運営に過失があり、それが現在20歳の女性が受けた被害の大きな要因だったと認めました。彼女によれば、子どもの頃に依存するようになり、6歳でYouTubeを見始めました。陪審は彼女に600万ドルの賠償を認めました。同様の訴訟が何千件も控えています。 <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">あと1本だけ。</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">その代償</p>
+      <h2 id="sleep">1時になる。そして2時。</h2>
+      <p>ベッドで1本の動画から始まります。気づけば真夜中で、寝るのがひどく遅くなり、疲れて目を覚まします。次の夜も同じことが起きます。</p>
+      <p>研究者は大人にも同じパターンを見ています。844人の大人を対象にしたベルギーの研究では、ベッドでのスマホが睡眠の質の低下と疲れの増加に結びついていました。 <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans と Van den Bulck, 2016</a></p>
+      <p>企業はそれを知っています。当時 Netflix の CEO だったリード・ヘイスティングスは2017年、ドラマにはまると夜更かしするので、会社は睡眠と競争しているのだと語りました。 <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">昼間を<em>つかもう。</em></h2>
+    <p class="eyebrow">夜だけではありません</p>
+    <h3 id="day">フィードは昼間も奪っていきます。</h3>
+    <p class="intro">Extra Blocker は、寝る時間だけでなく、仕事や勉強のあいだもフィードを閉じられます。</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4.8時間</p><p>アメリカの10代が1日にSNSに費やす平均時間。 <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40%</p><p>のアメリカの10代が、ほぼ常にオンラインだと答えています。10年前は24%でした。 <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11%</p><p>44の国と地域の11歳から15歳の生徒のうち、2022年にSNSの問題のある使い方の兆候を示した割合。2018年は7%でした。 <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">WHO欧州, 2024</a></p></div>
+      <div class="stat"><p class="num">47秒</p><p>グロリア・マークの2016年から2020年の研究で、注意が1つの画面にとどまってから切り替わるまでの平均時間。2003年には2分半でした。 <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">最新の研究も同じ方向を指しています。2025年、約10万人が参加した71件の研究をまとめた分析で、短い動画をよく見る人ほど注意力と衝動の抑制が弱い傾向が見つかりました。 <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">中断</p>
+    <h2 id="attention-title">何があなたを引き離すのでしょう？</h2>
+    <p>精神科医のアンデシュ・ハンセンは、本が難しくなるたびにスマートフォンに手を伸ばしていることに気づきました。Svenska Dagbladet 紙のコラムで、彼は効果があった方法を紹介しています。<strong>スマートフォンを別の部屋に置くと、以前のように読めるようになったのです。</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen、Svenska Dagbladet、2024、スウェーデン語</a>
+    <p>無視した通知でさえ、集中を乱すことがあります。ある実験では、スマートフォンが振動したり鳴ったりすると、手に取らなかった場合でも、注意力の課題の成績が下がりました。</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart ほか、Journal of Experimental Psychology: Human Perception and Performance、2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">集中する時間</p>
+    <h2 id="access-title">確認する回数を減らすと、何が変わるのでしょう？</h2>
+    <p>237人が参加した実地実験で、一部の人はスマートフォンの通知を届いたときではなく、1日3回まとめて受け取りました。<strong>その人たちは集中力が増し、気分が良くなり、スマートフォンをより自分でコントロールできていると感じ、ストレスも少ないと報告しました。</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz ほか、Computers in Human Behavior、2019</a>
+    <p>別のランダム化試験では、研究者がスマートフォンのインターネット接続を2週間ブロックしました。通話、SMS、パソコンでのインターネットは使えるままでした。平均すると、参加者は持続的注意のテストで成績が上がり、心の健康と幸福感が良くなったと報告しました。</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo ほか、PNAS Nexus、2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">集中とフロー</p>
+    <h2 id="focus-title">じっくり考え抜く時間</h2>
+    <p>カル・ニューポートは著書『Deep Work』で、中断されずに難しい課題に集中する方法を紹介しています。</p>
+    <p>最初は同じ段落を三度も読み返します。やがて話がつながり、時間を忘れます。</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport、Deep Work、2016</a>
+    <details>
+      <summary>集中力に関する研究</summary>
+      <p>始める前に、誘惑が来たときにどうするかを決めておきましょう。たとえば「YouTube を開きたくなったら、もう1文書く」。94の研究で、こうした計画は目標の達成をはっきり助けました。</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer、Sheeran、Advances in Experimental Social Psychology、2006</a>
+      <p>席を立つ前に、どこから再開するかを書き留めましょう。4つの研究で、時間が足りないとき、こうした短い計画は次のことに集中する助けになりました。</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy、Glomb、Organization Science、2018</a>
+      <p>研究者が124人の成人に、1週間メールの確認を1日3回までにするよう求めたところ、制限のない週よりストレスが少なく感じられました。</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev、Dunn、Computers in Human Behavior、2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">意志の力だけでは足りません。</h2>
+    <p>画面の向こう側には、あなたがとどまる1分ごとに稼ぐ企業がいます。夜中の1時、あなたは疲れています。アルゴリズムは決して疲れません。</p>
+    <p>オデュッセウスは、セイレーンの歌に抗えないとわかっていました。だから歌を聞く前に、自分をマストに縛りつけさせたのです。</p>
+    <p class="punch">Extra Blocker はその対抗力です。元気なうちに一度決めれば、コンピュータがそれを守り続けます。</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">Extra Blocker とすごす一夜</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">昼間</p>
+        <h3>元気なうちに決めましょう。</h3>
+        <p>1週間を一度描くだけ。あとはリストが毎晩ひとりでにオンとオフを繰り返し、リスト内のアプリは5分前に警告してから終了されます。</p>
+      </div>
+      <a class="screenshot" data-replay="もう一度" href="../images/app/ja-schedule.png?v=14220ae28a3d" aria-label="スクリーンショットを拡大。 夜間にブロックするリストを表示した Extra Blocker アプリ 22:00 → 06:00"><img src="../images/app/ja-schedule.png?v=14220ae28a3d" alt="夜間にブロックするリストを表示した Extra Blocker アプリ 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概要</span>
+      <span>DNS 保護</span>
+      <small>リスト</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>夜</strong>
+    <div class="film-tabs"><span>Webサイト</span><span>アプリ</span><b>スケジュール</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>月</small><i></i></span><span style="--column:1"><small>火</small><i></i></span><span style="--column:2"><small>水</small><i></i></span><span style="--column:3"><small>木</small><i></i></span><span style="--column:4"><small>金</small><i></i></span><span style="--column:5"><small>土</small><i></i></span><span style="--column:6"><small>日</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="もう一度" href="../images/app/ja-padlock.png?v=1dc6c0693caf" aria-label="スクリーンショットを拡大。 youtube.com、tiktok.com、reddit.com を含む Evening scroll リスト"><img src="../images/app/ja-padlock.png?v=1dc6c0693caf" alt="youtube.com、tiktok.com、reddit.com を含む Evening scroll リスト" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概要</span>
+      <span>DNS 保護</span>
+      <small>リスト</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>Webサイト</b><span>アプリ</span><span>スケジュール</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>ブロック</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">夕方</p>
+        <h3>ブロックは簡単。取り消しは難しく。</h3>
+        <p>新しい Web サイトはいつでも追加できます。何かを取り除くには管理者が必要で、ロックは15分後にまた閉じます。</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="もう一度" href="../images/app/ja-evening.png?v=05ad35adf29a" aria-label="スクリーンショットを拡大。 深夜1時20分の概要。3つのリストのうち2つがブロック中"><img src="../images/app/ja-evening.png?v=05ad35adf29a" alt="深夜1時20分の概要。3つのリストのうち2つがブロック中" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概要</span>
+      <span>DNS 保護</span>
+      <small>リスト</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>概要</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com は 夜 でブロックされています<br><b>ブロック中、06:00に解除</b></div>
+    <div class="film-row">夜<b>ブロック中</b></div>
+    <div class="film-row">Workday<b>利用可能</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">深夜1時20分</p>
+        <h3>あなたを起こしておくものはすべて閉じています。</h3>
+        <p>youtube.com が開かない理由をアプリに聞けば、どのリストが止めているかを教えてくれます。</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="もう一度" href="../images/app/ja-protection.png?v=2f0fd42e331a" aria-label="スクリーンショットを拡大。 保護の一覧と DNS サービスのリストを表示した DNS 保護ページ"><img src="../images/app/ja-protection.png?v=2f0fd42e331a" alt="保護の一覧と DNS サービスのリストを表示した DNS 保護ページ" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概要</span>
+      <span>DNS 保護</span>
+      <small>リスト</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>DNS 保護</strong>
+    <div class="film-check"><i>✓</i>コンピュータの DNS は Extra Blocker を通ります</div>
+    <div class="film-hint">Extra Blocker を迂回しうる暗号化 DNS。終日ブロックします。</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">一晩中</p>
+        <h3>ほかのブラウザでも同じです。</h3>
+        <p>ブロックはすべてのアプリとブラウザに効きます。ほかのアプリに組み込まれたものも同じです。迂回に使われかねない既知の DNS サービスは終日閉じています。</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> リストはひとりでに解除されます。あなたは眠れました。</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">最初の夜の前に</p>
+      <h3>一台のパソコンに二つのアカウント</h3>
+      <p>ロックの強さは、管理者のパスワードの強さで決まります。だからパソコンにアカウントを二つ用意し、その一つを手の届かないところに置きましょう。</p>
+      <ol>
+        <li><b>標準アカウント</b>は、それ以外の毎日のすべてに使います。ブロックを追加することはできますが、外すことも Extra Blocker をアンインストールすることもできません。</li>
+        <li><b>管理者アカウント</b>には、覚えていない長いパスワードを付けます。ロックを開けたり、ブロックを外したり、Extra Blocker をアンインストールしたりできるのはこのアカウントだけです。</li>
+        <li><b>夜はパスワードを手の届かない所に置きます。</b>夜間にブロックするメッセージアプリに保存したり、紙に書いて屋根裏にしまったり、信頼できる人に預けたりできます。必要なときに取り出せるようにしてください。</li>
+      </ol>
+      <p><a href="documentation.html#padlock">南京錠についてもっと見る</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">今夜から始めよう</p>
+    <h2 id="install-title">Extra Blocker をインストール</h2>
+
+    <div class="tabs" role="tablist" aria-label="お使いのデバイス">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+      <button type="button" role="tab" id="tab-mobile" aria-controls="mobile" aria-selected="false" tabindex="-1">スマホ</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-macos.pkg">Mac 版をダウンロード</a><small>macOS 12 以降</small></p>
+      </div>
+      <p>ダウンロードが終わったら、ファイルをダブルクリックします。Apple の署名がないため、最初は macOS が止めます。そのときは「システム設定」の「プライバシーとセキュリティ」を開き、「このまま開く」をクリックします。</p>
+      <p class="or"><span>または</span></p>
+      <h3>1行でインストール</h3>
+      <ol class="steps">
+        <li>⌘ とスペースキーを押し、<b>ターミナル</b>と入力して return キーを押します。</li>
+        <li>下の行をコピーし、⌘ V で貼り付けて return キーを押します。</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang ja</code><button class="copy" type="button" data-copied="コピーしました" data-selected="選択しました">コピー</button></div>
+      <p>何かが変わる前に、これから行う内容が表示されます。パスワードは入力しても画面に表示されませんが、それで正常です。</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-windows-amd64.zip">Windows 版をダウンロード</a><small>64 ビットの Windows 10 または 11</small></p>
+      </div>
+      <p>フォルダ全体を展開し、Install.cmd をダブルクリックします。Windows が警告したら、そのまま実行することを選べます。</p>
+      <p class="or"><span>または</span></p>
+      <h3>1行でインストール</h3>
+      <ol class="steps">
+        <li>スタートを開き、<b>PowerShell</b> と入力して Enter キーを押します。</li>
+        <li>下の行をコピーし、Ctrl V で貼り付けて Enter キーを押します。</li>
+      </ol>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang ja"</code><button class="copy" type="button" data-copied="コピーしました" data-selected="選択しました">コピー</button></div>
+      <p>Windows が管理者の許可を求めます。そのあと、これから行う内容が表示されます。y と答えるまで何も変わりません。</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="tabs" role="tablist" aria-label="Linux ディストリビューション">
+        <button type="button" role="tab" id="tab-ubuntu" aria-controls="ubuntu" aria-selected="true">Ubuntu, Debian, Mint</button>
+        <button type="button" role="tab" id="tab-fedora" aria-controls="fedora" aria-selected="false" tabindex="-1">Fedora</button>
+        <button type="button" role="tab" id="tab-arch" aria-controls="arch" aria-selected="false" tabindex="-1">Arch など</button>
+      </div>
+      <div class="panel on" id="ubuntu" role="tabpanel" aria-labelledby="tab-ubuntu">
+        <h4 class="nojs">Ubuntu, Debian, Mint</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.deb">Linux 版をダウンロード</a><small>Ubuntu 24.04、Debian 13、Linux Mint 22 以降、64 ビット</small></p>
+        </div>
+        <p>ファイルを開いて「インストール」をクリックします。そのあと、アプリケーションメニューから Extra Blocker を開きます。</p>
+        <p class="or"><span>または</span></p>
+      </div>
+      <div class="panel" id="fedora" role="tabpanel" aria-labelledby="tab-fedora">
+        <h4 class="nojs">Fedora</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.rpm">Linux 版をダウンロード</a><small>Fedora 45 以降、64 ビット</small></p>
+        </div>
+        <p>ファイルを開いて「インストール」をクリックします。そのあと、アプリケーションメニューから Extra Blocker を開きます。</p>
+        <p class="or"><span>または</span></p>
+      </div>
+      <div class="panel" id="arch" role="tabpanel" aria-labelledby="tab-arch">
+        <h4 class="nojs">Arch など</h4>
+        <p>下の行を使ってください。Arch、Manjaro など、systemd と nftables のあるシステムで動きます。</p>
+      </div>
+      <h3>1行でインストール</h3>
+      <ol class="steps">
+        <li><b>ターミナル</b>を開きます。多くの場合は Ctrl、Alt、T で開きます。</li>
+        <li>下の行をコピーし、Ctrl、Shift、V で貼り付けて Enter キーを押します。</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang ja</code><button class="copy" type="button" data-copied="コピーしました" data-selected="選択しました">コピー</button></div>
+      <p>何かが変わる前に、これから行う内容が表示されます。パスワードは入力しても画面に表示されませんが、それで正常です。</p>
+    </div>
+
+    <div class="panel" id="mobile" role="tabpanel" aria-labelledby="tab-mobile">
+      <h3 class="nojs">スマホ</h3>
+      <p>Extra Blocker はコンピュータ用です。スマートフォンでは次の方法があります。</p>
+      <h3>Android</h3>
+      <p>Android では、アプリとウェブサイトをロックする Lock Me Out がおすすめです。</p>
+      <div class="get">
+        <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.teqtic.lockmeout">Google Play で Lock Me Out を見る</a><small>無料、アプリ内課金あり。TEQTIC による独立したアプリです。</small></p>
+      </div>
+      <h3>iPhone</h3>
+      <p>同じくらい厳しくブロックできるものはありません。スクリーンタイムで制限を設定できますが、自分で解除することもできます。</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#pause-blocking">ブロックを一時停止</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="リンク">
+      <a href="documentation.html">ドキュメント</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">バージョン</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">ライセンス</a>
+    </nav>
+    <p>MIT ライセンスのフリーソフトウェアです。 <span class="machine">機械翻訳です。 <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(ja)%3A%20">翻訳の誤りを報告</a></span></p>
+    <small>地球の画像は NASA Earth Observatory によるものです。<a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>、<a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a>、<a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">雲</a>。</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="アプリのスクリーンショット">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="画面に合わせる">拡大</button>
+    <button type="button" id="dismiss" autofocus>閉じる</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

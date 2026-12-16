@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extra Blocker</title>
+<link rel="stylesheet" href="style.css">
+<script>
+  // The theme before the first paint, chosen as applyTheme in layout.js does, so a
+  // dark window never flashes light.
+  (() => {
+    let theme = null;
+    try { theme = localStorage.getItem('theme'); } catch { /* storage may be unavailable */ }
+    const dark = theme === 'dark' || (theme !== 'light' && !!window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  })();
+</script>
+</head>
+<body>
+<div id="app">
+  <aside class="side">
+    <div class="brand" id="brand"></div>
+    <div id="sidebar" class="scroll"></div>
+    <div id="update" class="updatecard" hidden></div>
+    <div id="statuscard" class="statuscard"></div>
+    <div id="language"></div>
+  </aside>
+  <main>
+    <header class="pagehead" id="pagehead"><div id="head"></div><p id="simnote" class="simnote" role="status" hidden></p><div class="headtools"><div id="simrow" class="simrow" hidden><button id="simbtn" class="simbtn" data-act="simmenu"></button><button id="simswitch" class="simbtn simswitch" data-act="simswitch"></button></div><button id="lock" class="lock" hidden></button><button id="themebtn" class="themebtn" data-act="toggletheme"></button></div></header>
+    <section id="page"></section>
+  </main>
+</div>
+<div id="tourshade" class="tourshade" hidden></div>
+<div id="tour" class="tour" role="dialog" aria-labelledby="tourtitle" hidden></div>
+<div id="toast" role="status" class="toast" hidden></div>
+<div id="modal" class="modal" hidden><div class="sheet" id="sheet"></div></div>
+<script src="base.js"></script>
+<script src="layout.js"></script>
+<script src="overview.js"></script>
+<script src="sites.js"></script>
+<script src="apps.js"></script>
+<script src="santa.js"></script>
+<script src="schedule.js"></script>
+<script src="dns.js"></script>
+<script src="accounts.js"></script>
+<script src="text.js"></script>
+<script src="tour.js"></script>
+<script src="updates.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

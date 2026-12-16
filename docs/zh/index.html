@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="zh-Hans" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="信息流的设计让你停不下来。到了该睡觉的时候，Extra Blocker 会关掉它们，覆盖整台电脑和每个浏览器，包括内置在其他 App 中的浏览器。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/zh/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="夺回夜晚。到了该睡觉的时候，Extra Blocker 会在整台电脑上关掉信息流。">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="夺回夜晚。到了该睡觉的时候，Extra Blocker 会在整台电脑上关掉信息流。">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=96d9218b7899">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://3h4.github.io/extrablocker/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/zh/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=95880f5c2820" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="网站">
+      <a class="hide-small" href="documentation.html">文档</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>简体中文</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh" aria-current="true">简体中文</a></li><li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li></ul></details>
+      <a class="btn btn-small" href="#install">安装</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1><span class="moonlit">夺回</span><span class="gold">夜晚。</span></h1>
+      <p class="lead">你本来只想看一个视频，转眼就过了午夜。用 Extra Blocker 可以在整台电脑上屏蔽 Facebook、Instagram、TikTok、YouTube、X、LinkedIn 等平台的信息流。 <span class="tagline">保护你的注意力，远离让人上瘾的算法。</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>免费安装</a>
+        <a class="btn btn-ghost" href="#a-night">看看它如何运作</a>
+      </div>
+      <p class="free">开源，支持 Mac、Windows 和 Linux</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> 向下滚动，迎接日出</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">为什么这么难停下来</p>
+      <h2 id="why">不是你的问题。<br>是设计的问题。</h2>
+      <p class="intro">烟草公司几十年前就知道香烟会让人上瘾，却照样销售。Facebook 首任总裁肖恩·帕克说过，Facebook 和之后的应用，就是为了尽可能多地占用你的时间和注意力而打造的，靠的是利用人类心理的一个弱点。他说，他们心里清楚，却照样做了。 <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">钱来自广告。2025 年 Meta 的 <b>2010 亿美元</b>收入中，有 <b>1960 亿美元</b>来自广告。YouTube 靠广告和订阅收入超过 <b>600 亿美元</b>。你停留得越久，他们能给你看的广告就越多。 <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>无限滚动</h3>
+        <p>信息流永无尽头，所以没有一个自然的停止点。无限滚动的发明者<a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">如今想要废除它</a>。</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>自动播放</h3>
+        <p>还没来得及决定停下，下一个视频就已经开始了。</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>通知</h3>
+        <p>一声提示音或一个红色数字把你拉回来，偏偏在你打算睡觉的时候。</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>内容推荐</h3>
+        <p>你看过的内容会训练算法。每条新推荐都让你多一个留下来的理由。 <strong class="hook-end">你被困住了。每次点击，算法都会学到更多。</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>烟草公司过了几十年才被追究责任。对科技公司来说，这已经开始了。</p>
+      <p>2026 年 2 月，欧盟委员会初步认定，TikTok 的成瘾性设计，包括无限滚动、自动播放和通知，违反了欧盟《数字服务法》。TikTok 已驳回这一认定。 <a class="src" href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">欧盟委员会</a></p>
+      <p>2026 年 3 月，洛杉矶的陪审团认定 Meta 和 YouTube 在平台的设计或运营上存在过失，而且这是一名如今 20 岁的年轻女性受到伤害的重要原因。她说自己从小就上瘾，6 岁开始看 YouTube。陪审团判给她 600 万美元赔偿。还有数千起类似案件在等待审理。 <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">就再看一个视频。</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">代价是什么</p>
+      <h2 id="sleep">一点了。然后两点。</h2>
+      <p>一切从床上的一个视频开始。然后已是深夜，你睡得太晚，醒来很累。第二天晚上又是这样。</p>
+      <p>研究人员在成年人身上也看到同样的模式。在一项有 844 名成年人参与的比利时研究中，睡前在床上用手机与更差的睡眠和更多疲劳相关。 <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans 和 Van den Bulck, 2016</a></p>
+      <p>这些公司心知肚明。时任 Netflix 首席执行官的里德·哈斯廷斯 2017 年说，追剧上瘾的人会熬到深夜，所以公司是在和睡眠竞争。 <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">把握<em>白天。</em></h2>
+    <p class="eyebrow">不只是夜里</p>
+    <h3 id="day">信息流也在吞掉你的白天。</h3>
+    <p class="intro">Extra Blocker 也能在你工作或学习时关掉它们，而不只是在该睡觉的时候。</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4.8 小时</p><p>是美国青少年平均每天花在社交媒体上的时间。 <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40%</p><p>的美国青少年说自己几乎一直在线。十年前这一比例是 24%。 <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11%</p><p>44 个国家和地区的 11 至 15 岁学生中，有这么多人在 2022 年出现问题性使用社交媒体的迹象。2018 年为 7%。 <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">世卫组织欧洲区域办事处, 2024</a></p></div>
+      <div class="stat"><p class="num">47 秒</p><p>在格洛丽亚·马克 2016 至 2020 年的研究中，注意力平均只在一个屏幕上停留这么久就会切换。2003 年时是两分半钟。 <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">最新的研究指向同一个方向。2025 年一项汇总了 71 项研究、近 10 万名参与者的分析发现，看短视频越多，注意力和冲动控制往往越差。 <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">干扰</p>
+    <h2 id="attention-title">是什么把你拉走？</h2>
+    <p>精神科医生安德斯·汉森发现，每当一本书读起来变难，他就会伸手去拿手机。他在《瑞典日报》（Svenska Dagbladet）的专栏中讲述了对他有效的办法。<strong>他把手机放在另一个房间，又能像从前一样读书了。</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen，Svenska Dagbladet，2024，瑞典语</a>
+    <p>即使是你没有理会的通知，也会打断你的专注。在一项实验中，手机振动或响铃时，人们在注意力任务上的表现变差了，即使他们从未拿起手机。</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart 等，Journal of Experimental Psychology: Human Perception and Performance，2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">专注的时间</p>
+    <h2 id="access-title">少查看一些，会有什么变化？</h2>
+    <p>在一项有 237 人参与的实地实验中，一部分人的手机通知每天分三次集中推送，而不是随到随推。<strong>他们感到更专注、心情更好、更能掌控手机，并报告压力更小。</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz 等，Computers in Human Behavior，2019</a>
+    <p>在另一项随机试验中，研究人员把智能手机的上网功能屏蔽了两周。通话、短信和电脑上网仍然可用。平均而言，参与者在持续注意力测试中表现更好，并报告心理健康和幸福感有所改善。</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo 等，PNAS Nexus，2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">专注与心流</p>
+    <h2 id="focus-title">让思绪不被打断</h2>
+    <p>卡尔·纽波特在《深度工作》中介绍了如何排除干扰，全神贯注地处理难题。</p>
+    <p>起初，同一段话你读了三遍。后来思路渐渐清晰，你忘了时间。</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport，Deep Work，2016</a>
+    <details>
+      <summary>专注力研究</summary>
+      <p>开始之前就想好冲动来时怎么做，比如“如果我想打开 YouTube，我就再写一句话”。在 94 项研究中，这样的计划明显帮助人们实现了目标。</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer 和 Sheeran，Advances in Experimental Social Psychology，2006</a>
+      <p>起身之前，写下回来时从哪里开始。在四项研究中，当时间紧张时，这样一个简短的计划帮助人们专注于接下来的事。</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy 和 Glomb，Organization Science，2018</a>
+      <p>研究人员请 124 名成年人在一周内每天最多查看三次邮件，与没有限制的一周相比，他们感到的压力更小。</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev 和 Dunn，Computers in Human Behavior，2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">光靠意志力不够。</h2>
+    <p>屏幕另一边的公司，靠你多停留的每一分钟赚钱。凌晨一点，你累了。算法从来不累。</p>
+    <p>奥德修斯知道自己抵挡不住塞壬的歌声。所以他在听到歌声之前，就让人把自己绑在了桅杆上。</p>
+    <p class="punch">Extra Blocker 就是那股反向的力量。你在精神饱满时决定一次，电脑会一直坚持下去。</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">与 Extra Blocker 共度一夜</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">白天</p>
+        <h3>趁精神饱满时做决定。</h3>
+        <p>把一周画一次。之后列表会每晚自动开启和关闭，列表中的 App 会在关闭前五分钟发出提醒。</p>
+      </div>
+      <a class="screenshot" data-replay="重播" href="../images/app/zh-schedule.png?v=401bb87bd8c7" aria-label="放大截图。 Extra Blocker App，带有一个夜间屏蔽的列表 22:00 → 06:00"><img src="../images/app/zh-schedule.png?v=401bb87bd8c7" alt="Extra Blocker App，带有一个夜间屏蔽的列表 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概览</span>
+      <span>DNS 保护</span>
+      <small>列表</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜间</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>夜间</strong>
+    <div class="film-tabs"><span>网站</span><span>App</span><b>日程</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>周一</small><i></i></span><span style="--column:1"><small>周二</small><i></i></span><span style="--column:2"><small>周三</small><i></i></span><span style="--column:3"><small>周四</small><i></i></span><span style="--column:4"><small>周五</small><i></i></span><span style="--column:5"><small>周六</small><i></i></span><span style="--column:6"><small>周日</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="重播" href="../images/app/zh-padlock.png?v=610bf5c54de9" aria-label="放大截图。 Evening scroll 列表，包含 youtube.com、tiktok.com 和 reddit.com"><img src="../images/app/zh-padlock.png?v=610bf5c54de9" alt="Evening scroll 列表，包含 youtube.com、tiktok.com 和 reddit.com" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概览</span>
+      <span>DNS 保护</span>
+      <small>列表</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜间</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>网站</b><span>App</span><span>日程</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>屏蔽</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">傍晚</p>
+        <h3>屏蔽很容易，撤销很难。</h3>
+        <p>随时都可以添加新网站。移除任何内容都需要管理员，而且锁会在 15 分钟后重新锁上。</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="重播" href="../images/app/zh-evening.png?v=9b6300b7a043" aria-label="放大截图。 凌晨 1:20 的概览，三个列表中有两个正在屏蔽"><img src="../images/app/zh-evening.png?v=9b6300b7a043" alt="凌晨 1:20 的概览，三个列表中有两个正在屏蔽" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概览</span>
+      <span>DNS 保护</span>
+      <small>列表</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜间</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>概览</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com 被 夜间 屏蔽<br><b>正在屏蔽，06:00解除</b></div>
+    <div class="film-row">夜间<b>正在屏蔽</b></div>
+    <div class="film-row">Workday<b>当前可用</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">凌晨 1:20</p>
+        <h3>一切让你醒着的东西都关上了。</h3>
+        <p>问问 App 为什么打不开 youtube.com，它会告诉你是哪些列表挡住了它。</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="重播" href="../images/app/zh-protection.png?v=2f066cfd4bd2" aria-label="放大截图。 DNS 保护页面，显示各项保护和 DNS 服务列表"><img src="../images/app/zh-protection.png?v=2f066cfd4bd2" alt="DNS 保护页面，显示各项保护和 DNS 服务列表" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>概览</span>
+      <span>DNS 保护</span>
+      <small>列表</small>
+      <span>Evening scroll</span><span>Workday</span><span>夜间</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>DNS 保护</strong>
+    <div class="film-check"><i>✓</i>电脑的 DNS 经过 Extra Blocker</div>
+    <div class="film-hint">否则可能绕过 Extra Blocker 的加密 DNS。全天屏蔽。</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">整夜</p>
+        <h3>换个浏览器也没用。</h3>
+        <p>屏蔽对所有 App 和浏览器都有效，包括内置在其他 App 中的浏览器。可能绕过它的已知 DNS 服务全天关闭。</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> 列表会自己解除。你睡着了。</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">第一晚之前</p>
+      <h3>一台电脑，两个账户</h3>
+      <p>锁的强度永远取决于管理员密码。所以给电脑设两个账户，并把其中一个放在你够不着的地方。</p>
+      <ol>
+        <li><b>一个标准账户</b>，每天的其他事情都用它。它可以添加屏蔽，但不能移除，也不能卸载 Extra Blocker。</li>
+        <li><b>一个管理员账户</b>，密码要长，而且你自己记不住。只有它能打开锁、移除屏蔽或卸载 Extra Blocker。</li>
+        <li><b>晚上把密码放在不容易拿到的地方。</b>你可以用夜间被屏蔽的聊天软件保存密码，把纸条放在阁楼上，或交给信任的亲友保管。请确保需要时能取回密码。</li>
+      </ol>
+      <p><a href="documentation.html#padlock">进一步了解挂锁</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">今晚就开始</p>
+    <h2 id="install-title">安装 Extra Blocker</h2>
+
+    <div class="tabs" role="tablist" aria-label="你的设备">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+      <button type="button" role="tab" id="tab-mobile" aria-controls="mobile" aria-selected="false" tabindex="-1">手机</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-macos.pkg">下载 Mac 版</a><small>macOS 12 或更高版本</small></p>
+      </div>
+      <p>下载完成后，双击该文件。它没有 Apple 的签名，所以 macOS 第一次会阻止它。这时前往“系统设置，隐私与安全性”，点按“仍要打开”。</p>
+      <p class="or"><span>或者</span></p>
+      <h3>一行命令安装</h3>
+      <ol class="steps">
+        <li>按下 ⌘ 和空格键，输入<b>终端</b>，然后按回车键。</li>
+        <li>复制这一行，用 ⌘ V 粘贴，然后按回车键。</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang zh</code><button class="copy" type="button" data-copied="已拷贝" data-selected="已选中">拷贝</button></div>
+      <p>在做任何更改之前，你会先看到将要执行的操作。输入密码时屏幕上不会显示，这是正常的。</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-windows-amd64.zip">下载 Windows 版</a><small>64 位 Windows 10 或 11</small></p>
+      </div>
+      <p>解压整个文件夹，双击 Install.cmd。如果 Windows 发出警告，你可以选择仍然运行。</p>
+      <p class="or"><span>或者</span></p>
+      <h3>一行命令安装</h3>
+      <ol class="steps">
+        <li>打开“开始”，输入 <b>PowerShell</b>，然后按 Enter 键。</li>
+        <li>复制这一行，用 Ctrl V 粘贴，然后按 Enter 键。</li>
+      </ol>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang zh"</code><button class="copy" type="button" data-copied="已拷贝" data-selected="已选中">拷贝</button></div>
+      <p>Windows 会要求管理员授权。然后你会看到将要执行的操作，在你回答 y 之前不会有任何更改。</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="tabs" role="tablist" aria-label="Linux 发行版">
+        <button type="button" role="tab" id="tab-ubuntu" aria-controls="ubuntu" aria-selected="true">Ubuntu, Debian, Mint</button>
+        <button type="button" role="tab" id="tab-fedora" aria-controls="fedora" aria-selected="false" tabindex="-1">Fedora</button>
+        <button type="button" role="tab" id="tab-arch" aria-controls="arch" aria-selected="false" tabindex="-1">Arch 和其他</button>
+      </div>
+      <div class="panel on" id="ubuntu" role="tabpanel" aria-labelledby="tab-ubuntu">
+        <h4 class="nojs">Ubuntu, Debian, Mint</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.deb">下载 Linux 版</a><small>Ubuntu 24.04、Debian 13、Linux Mint 22 或更高版本，64 位</small></p>
+        </div>
+        <p>打开文件，点击“安装”。然后从应用程序菜单打开 Extra Blocker。</p>
+        <p class="or"><span>或者</span></p>
+      </div>
+      <div class="panel" id="fedora" role="tabpanel" aria-labelledby="tab-fedora">
+        <h4 class="nojs">Fedora</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.rpm">下载 Linux 版</a><small>Fedora 45 或更高版本，64 位</small></p>
+        </div>
+        <p>打开文件，点击“安装”。然后从应用程序菜单打开 Extra Blocker。</p>
+        <p class="or"><span>或者</span></p>
+      </div>
+      <div class="panel" id="arch" role="tabpanel" aria-labelledby="tab-arch">
+        <h4 class="nojs">Arch 和其他</h4>
+        <p>请使用下面这一行。它适用于 Arch、Manjaro 以及其他带 systemd 和 nftables 的系统。</p>
+      </div>
+      <h3>一行命令安装</h3>
+      <ol class="steps">
+        <li>打开<b>终端</b>，通常可以按 Ctrl、Alt 和 T。</li>
+        <li>复制这一行，用 Ctrl、Shift 和 V 粘贴，然后按 Enter 键。</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang zh</code><button class="copy" type="button" data-copied="已拷贝" data-selected="已选中">拷贝</button></div>
+      <p>在做任何更改之前，你会先看到将要执行的操作。输入密码时屏幕上不会显示，这是正常的。</p>
+    </div>
+
+    <div class="panel" id="mobile" role="tabpanel" aria-labelledby="tab-mobile">
+      <h3 class="nojs">手机</h3>
+      <p>Extra Blocker 是为电脑设计的。在手机上，你可以这样做。</p>
+      <h3>Android</h3>
+      <p>在 Android 上推荐使用 Lock Me Out，它可以锁定应用和网站。</p>
+      <div class="get">
+        <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.teqtic.lockmeout">在 Google Play 上查看 Lock Me Out</a><small>免费，提供应用内购买。由 TEQTIC 开发的独立应用。</small></p>
+      </div>
+      <h3>iPhone</h3>
+      <p>那里没有同样严格的屏蔽工具。你可以用“屏幕使用时间”设置限额，但也可以自己取消。</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#pause-blocking">暂停屏蔽</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="链接">
+      <a href="documentation.html">文档</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">版本</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">许可证</a>
+    </nav>
+    <p>采用 MIT 许可证的自由软件。 <span class="machine">机器翻译。 <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(zh)%3A%20">报告翻译错误</a></span></p>
+    <small>地球图像来自 NASA Earth Observatory：<a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>、<a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> 和<a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">云层</a>。</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="应用截图">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="适应屏幕">放大</button>
+    <button type="button" id="dismiss" autofocus>关闭</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>
