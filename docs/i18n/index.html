@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="{{@lang}}" data-root="{{@root}}" data-page="{{@page}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="{{@root}}earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="{{meta.description}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="{{@canonical}}">
+<meta property="og:title" content="{{@socialTitle}}">
+<meta property="og:description" content="{{@socialDescription}}">
+<meta property="og:image" content="{{@socialImage}}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{@socialTitle}}">
+<meta name="twitter:description" content="{{@socialDescription}}">
+<meta name="twitter:image" content="{{@socialImage}}">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="{{@root}}apple-touch-icon.png">
+<link rel="manifest" href="{{@root}}site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="{{@root}}icon.png">
+<link rel="stylesheet" href="{{@root}}{{@homestyle}}">
+{{@alternates}}
+<script>document.documentElement.classList.add('js')</script>
+<script src="{{@root}}{{@script}}" defer></script>
+<script src="{{@root}}{{@renderer}}" defer></script>
+<script src="{{@root}}{{@homescript}}" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="{{@root}}{{@shader}}" data-catalog="{{@root}}{{@catalog}}"
+  data-switches="{{@root}}{{@switches}}" data-day="{{@root}}{{@land}}" data-night="{{@root}}{{@lights}}" data-clouds="{{@root}}{{@weather}}"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="{{@root}}icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="{{nav.label}}">
+      <a class="hide-small" href="{{@docs}}">{{nav.docs}}</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      {{@langmenu}}
+      <a class="btn btn-small" href="#install">{{nav.install}}</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>{{hero.title}}</h1>
+      <p class="lead">{{hero.lead}} <span class="tagline">{{hero.tagline}}</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>{{hero.install}}</a>
+        <a class="btn btn-ghost" href="#a-night">{{hero.how}}</a>
+      </div>
+      <p class="free">{{hero.free}}</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> {{hero.scroll}}</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">{{why.eyebrow}}</p>
+      <h2 id="why">{{why.title}}</h2>
+      <p class="intro">{{why.intro}}</p>
+      <p class="intro">{{why.money}}</p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>{{hook.1.title}}</h3>
+        <p>{{hook.1.text}}</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>{{hook.2.title}}</h3>
+        <p>{{hook.2.text}}</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>{{hook.3.title}}</h3>
+        <p>{{hook.3.text}}</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>{{hook.4.title}}</h3>
+        <p>{{hook.4.text}} <strong class="hook-end">{{hook.4.end}}</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>{{why.court}}</p>
+      <p>{{why.court.eu}}</p>
+      <p>{{why.court.jury}}</p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">{{cost.note}}</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">{{cost.eyebrow}}</p>
+      <h2 id="sleep">{{cost.title}}</h2>
+      <p>{{cost.p1}}</p>
+      <p>{{cost.p2}}</p>
+      <p>{{cost.p3}}</p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">{{numbers.chapter}}</h2>
+    <p class="eyebrow">{{numbers.eyebrow}}</p>
+    <h3 id="day">{{numbers.title}}</h3>
+    <p class="intro">{{numbers.intro}}</p>
+    <div class="stats">
+      <div class="stat"><p class="num">{{numbers.1.num}}</p><p>{{numbers.1.text}}</p></div>
+      <div class="stat"><p class="num">{{numbers.2.num}}</p><p>{{numbers.2.text}}</p></div>
+      <div class="stat"><p class="num">{{numbers.3.num}}</p><p>{{numbers.3.text}}</p></div>
+      <div class="stat"><p class="num">{{numbers.4.num}}</p><p>{{numbers.4.text}}</p></div>
+    </div>
+    <p class="research">{{numbers.research}}</p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">{{focus.1.eyebrow}}</p>
+    <h2 id="attention-title">{{focus.1.title}}</h2>
+    <p>{{focus.1.p1}}</p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">{{src.hansen}}</a>
+    <p>{{focus.1.p2}}</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">{{src.stothart}}</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">{{focus.3.eyebrow}}</p>
+    <h2 id="access-title">{{focus.3.title}}</h2>
+    <p>{{focus.3.p1}}</p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">{{src.fitz}}</a>
+    <p>{{focus.3.p2}}</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">{{src.castelo}}</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">{{workday.eyebrow}}</p>
+    <h2 id="focus-title">{{workday.title}}</h2>
+    <p>{{workday.intro}}</p>
+    <p>{{workday.3.text}}</p>
+    <a class="src" href="https://calnewport.com/writing/">{{src.newport}}</a>
+    <details>
+      <summary>{{workday.1.title}}</summary>
+      <p>{{workday.1.text}}</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">{{src.gollwitzer}}</a>
+      <p>{{workday.2.text}}</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">{{src.leroyglomb}}</a>
+      <p>{{workday.4.text}}</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">{{src.kushlev}}</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">{{turn.title}}</h2>
+    <p>{{turn.p}}</p>
+    <p>{{turn.p2}}</p>
+    <p class="punch">{{turn.punch}}</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">{{story.title}}</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">{{story.1.kicker}}</p>
+        <h3>{{story.1.title}}</h3>
+        <p>{{story.1.text}}</p>
+      </div>
+      <a class="screenshot" data-replay="{{@replay}}" href="{{@root}}{{shot:schedule}}" aria-label="{{shot.enlarge}} {{mock.label}} 22:00 → 06:00"><img src="{{@root}}{{shot:schedule}}" alt="{{mock.label}} 22:00 → 06:00" width="3240" height="1980" loading="lazy">{{film:schedule}}</a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="{{@replay}}" href="{{@root}}{{shot:padlock}}" aria-label="{{shot.enlarge}} {{story.2.alt}}"><img src="{{@root}}{{shot:padlock}}" alt="{{story.2.alt}}" width="3240" height="1980" loading="lazy">{{film:padlock}}</a>
+      <div class="step-text">
+        <p class="kicker">{{story.2.kicker}}</p>
+        <h3>{{story.2.title}}</h3>
+        <p>{{story.2.text}}</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="{{@replay}}" href="{{@root}}{{shot:evening}}" aria-label="{{shot.enlarge}} {{story.3.alt}}"><img src="{{@root}}{{shot:evening}}" alt="{{story.3.alt}}" width="3240" height="1980" loading="lazy">{{film:evening}}</a>
+      <div class="step-text">
+        <p class="kicker">{{story.3.kicker}}</p>
+        <h3>{{story.3.title}}</h3>
+        <p>{{story.3.text}}</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="{{@replay}}" href="{{@root}}{{shot:protection}}" aria-label="{{shot.enlarge}} {{story.4.alt}}"><img src="{{@root}}{{shot:protection}}" alt="{{story.4.alt}}" width="3240" height="1980" loading="lazy">{{film:protection}}</a>
+      <div class="step-text">
+        <p class="kicker">{{story.4.kicker}}</p>
+        <h3>{{story.4.title}}</h3>
+        <p>{{story.4.text}}</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> {{story.morning}}</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">{{story.setup.kicker}}</p>
+      <h3>{{story.setup.title}}</h3>
+      <p>{{story.setup.intro}}</p>
+      <ol>
+        <li>{{story.setup.1}}</li>
+        <li>{{story.setup.2}}</li>
+        <li>{{story.setup.3}}</li>
+      </ol>
+      <p><a href="{{@docs}}#padlock">{{story.setup.more}}</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">{{install.eyebrow}}</p>
+    <h2 id="install-title">{{install.title}}</h2>
+
+    <div class="tabs" role="tablist" aria-label="{{install.tabs}}">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+      <button type="button" role="tab" id="tab-mobile" aria-controls="mobile" aria-selected="false" tabindex="-1">{{install.mobile}}</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="get">
+        <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="{{@packages}}macos.pkg">{{install.get.mac}}</a><small>{{install.needs.mac}}</small></p>
+      </div>
+      <p>{{install.open.mac}}</p>
+      <p class="or"><span>{{install.or}}</span></p>
+      <h3>{{install.line}}</h3>
+      <ol class="steps">
+        <li>{{install.step.mac}}</li>
+        <li>{{install.paste.mac}}</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang {{@code}}</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+      <p>{{install.then.unix}}</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="get">
+        <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="{{@packages}}windows-amd64.zip">{{install.get.windows}}</a><small>{{install.needs.windows}}</small></p>
+      </div>
+      <p>{{install.open.windows}}</p>
+      <p class="or"><span>{{install.or}}</span></p>
+      <h3>{{install.line}}</h3>
+      <ol class="steps">
+        <li>{{install.step.windows}}</li>
+        <li>{{install.paste.windows}}</li>
+      </ol>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang {{@code}}"</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+      <p>{{install.then.windows}}</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="tabs" role="tablist" aria-label="{{install.distros}}">
+        <button type="button" role="tab" id="tab-ubuntu" aria-controls="ubuntu" aria-selected="true">Ubuntu, Debian, Mint</button>
+        <button type="button" role="tab" id="tab-fedora" aria-controls="fedora" aria-selected="false" tabindex="-1">Fedora</button>
+        <button type="button" role="tab" id="tab-arch" aria-controls="arch" aria-selected="false" tabindex="-1">{{install.distro.other}}</button>
+      </div>
+      <div class="panel on" id="ubuntu" role="tabpanel" aria-labelledby="tab-ubuntu">
+        <h4 class="nojs">Ubuntu, Debian, Mint</h4>
+        <div class="get">
+          <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="{{@packages}}linux.deb">{{install.get.linux}}</a><small>{{install.needs.deb}}</small></p>
+        </div>
+        <p>{{install.open.linux}}</p>
+        <p class="or"><span>{{install.or}}</span></p>
+      </div>
+      <div class="panel" id="fedora" role="tabpanel" aria-labelledby="tab-fedora">
+        <h4 class="nojs">Fedora</h4>
+        <div class="get">
+          <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="{{@packages}}linux.rpm">{{install.get.linux}}</a><small>{{install.needs.rpm}}</small></p>
+        </div>
+        <p>{{install.open.linux}}</p>
+        <p class="or"><span>{{install.or}}</span></p>
+      </div>
+      <div class="panel" id="arch" role="tabpanel" aria-labelledby="tab-arch">
+        <h4 class="nojs">{{install.distro.other}}</h4>
+        <p>{{install.other}}</p>
+      </div>
+      <h3>{{install.line}}</h3>
+      <ol class="steps">
+        <li>{{install.step.linux}}</li>
+        <li>{{install.paste.linux}}</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang {{@code}}</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+      <p>{{install.then.unix}}</p>
+    </div>
+
+    <div class="panel" id="mobile" role="tabpanel" aria-labelledby="tab-mobile">
+      <h3 class="nojs">{{install.mobile}}</h3>
+      <p>{{install.mobile.intro}}</p>
+      <h3>Android</h3>
+      <p>{{install.mobile.android}}</p>
+      <div class="get">
+        <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.teqtic.lockmeout">{{install.get.android}}</a><small>{{install.needs.android}}</small></p>
+      </div>
+      <h3>iPhone</h3>
+      <p>{{install.mobile.iphone}}</p>
+    </div>
+
+    <p class="more"><a href="{{@docs}}#pause-blocking">{{install.trouble}}</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="{{@root}}icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="{{foot.label}}">
+      <a href="{{@docs}}">{{nav.docs}}</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">{{foot.releases}}</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">{{foot.license}}</a>
+    </nav>
+    <p>{{foot.free}}{{@machine}}</p>
+    <small>{{foot.nasa}}</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="{{viewer.label}}">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="{{viewer.fit}}">{{viewer.zoom}}</button>
+    <button type="button" id="dismiss" autofocus>{{viewer.close}}</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

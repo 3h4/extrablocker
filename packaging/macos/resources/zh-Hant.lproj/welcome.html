@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>Extra Blocker 按你的時間表為整台電腦封鎖網站，也包括其他 App 內建的瀏覽器。</p>
+<p>安裝時會發生這些事：</p>
+<ul>
+<li>程式 <code>extrablocker</code> 和 <code>extrablockerd</code> 放在 /usr/local/bin，App 放在「應用程式」中。</li>
+<li>服務啟動並成為電腦的 DNS，但只在通過健康檢查之後。舊的 DNS 設定會先儲存起來。</li>
+<li>會打開一個關閉瀏覽器安全 DNS 的描述檔。請在系統設定的「隱私權與安全性，描述檔」中批准它，較新的 macOS 在「一般，裝置管理」中。</li>
+<li>清單開始時，清單中的 App 會被關閉。提前五分鐘會有通知，讓你有時間儲存。</li>
+</ul>
+<p>如果出了問題，這個指令會立即交還 DNS，即使安裝已損壞：</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

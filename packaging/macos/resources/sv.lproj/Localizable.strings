@@ -1,0 +1,3 @@
+/* The choices in Extra Blocker's installer package. build.sh fills in @VERSION@. */
+"EXTRABLOCKER_TITLE" = "Extra Blocker @VERSION@";
+"EXTRABLOCKER_DESCRIPTION" = "Tjänsten som blockerar webbplatser via DNS, kommandot extrablocker och appen. Krävs.";

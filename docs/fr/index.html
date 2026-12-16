@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="fr" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="Les fils sont conçus pour que vous ne vous arrêtiez jamais. Extra Blocker les ferme quand il est l’heure de dormir, sur tout l’ordinateur et dans chaque navigateur, y compris ceux intégrés à d’autres apps.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/fr/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="Reprenez la nuit. Extra Blocker ferme les fils quand il est l’heure de dormir, sur tout l’ordinateur.">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="Reprenez la nuit. Extra Blocker ferme les fils quand il est l’heure de dormir, sur tout l’ordinateur.">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=96d9218b7899">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://3h4.github.io/extrablocker/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/fr/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=95880f5c2820" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="Site">
+      <a class="hide-small" href="documentation.html">Documentation</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="Langue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Français</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li></ul></details>
+      <a class="btn btn-small" href="#install">Installer</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>Reprenez <span class="moonlit">la</span> <span class="gold">nuit.</span></h1>
+      <p class="lead">Vous vouliez regarder une seule vidéo. Il est déjà plus de minuit. Avec Extra Blocker, vous pouvez bloquer Facebook, Instagram, TikTok, YouTube, X, LinkedIn et d’autres fils sur tout l’ordinateur. <span class="tagline">Protégez votre attention des algorithmes addictifs.</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Installer gratuitement</a>
+        <a class="btn btn-ghost" href="#a-night">Voir comment ça marche</a>
+      </div>
+      <p class="free">Open source pour Mac, Windows et Linux</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> Faites défiler jusqu’au lever du soleil</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">Pourquoi c’est si dur d’arrêter</p>
+      <h2 id="why">Ce n’est pas vous.<br>C’est la conception.</h2>
+      <p class="intro">Les cigarettiers ont su pendant des décennies que la cigarette rendait dépendant, et l’ont vendue quand même. Sean Parker, premier président de Facebook, a raconté que Facebook et les applis qui ont suivi ont été conçus pour accaparer le plus possible de votre temps et de votre attention, en exploitant une vulnérabilité de la psychologie humaine. Ils le savaient, selon lui, et l’ont fait quand même. <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">L’argent vient de la publicité. Sur les <b>201 milliards de dollars</b> de revenus de Meta en 2025, <b>196 milliards</b> venaient de la publicité. YouTube a rapporté plus de <b>60 milliards de dollars</b> avec la publicité et les abonnements. Plus vous restez, plus ils peuvent vous montrer de publicités. <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>Défilement infini</h3>
+        <p>Le fil ne s’arrête jamais, il n’y a donc pas d’endroit naturel où s’arrêter. L’inventeur du défilement infini <a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">veut aujourd’hui le supprimer</a>.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>Lecture automatique</h3>
+        <p>La vidéo suivante a déjà commencé avant que vous ayez eu le temps de décider d’arrêter.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>Notifications</h3>
+        <p>Un son ou un chiffre rouge vous ramène, juste au moment où vous pensiez aller vous coucher.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>Recommandations</h3>
+        <p>Chaque vidéo que vous regardez entraîne l’algorithme. Chaque recommandation vous donne une raison de plus de rester. <strong class="hook-end">Vous êtes pris au piège. L’algorithme apprend à chaque clic.</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>Il a fallu des décennies pour que les cigarettiers rendent des comptes. Pour les géants de la tech, cela a commencé.</p>
+      <p>En février 2026, la Commission européenne a conclu à titre préliminaire que le design addictif de TikTok, notamment le défilement infini, la lecture automatique et les notifications, enfreint le règlement européen sur les services numériques. TikTok a rejeté ces conclusions. <a class="src" href="https://digital-strategy.ec.europa.eu/fr/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">Commission européenne</a></p>
+      <p>En mars 2026, un jury de Los Angeles a estimé que Meta et YouTube avaient été négligents dans la conception ou la gestion de leurs plateformes, et que cela avait largement contribué au préjudice subi par une jeune femme, aujourd’hui âgée de 20 ans. Elle dit être devenue dépendante enfant et avoir commencé YouTube à six ans. Le jury lui a accordé 6 millions de dollars. Des milliers d’affaires semblables attendent. <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">Juste une vidéo de plus.</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">Ce que ça coûte</p>
+      <h2 id="sleep">Il est une heure. Puis deux.</h2>
+      <p>Ça commence par une vidéo au lit. Puis c’est le milieu de la nuit, vous vous endormez bien trop tard et vous vous réveillez fatigué. Le soir suivant, ça recommence.</p>
+      <p>Les chercheurs voient le même schéma chez les adultes. Dans une étude belge auprès de 844 adultes, le téléphone au lit allait de pair avec un moins bon sommeil et plus de fatigue. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans et Van den Bulck, 2016</a></p>
+      <p>Les entreprises le savent. Reed Hastings, alors patron de Netflix, a dit en 2017 que lorsqu’on devient accro à une série, on veille tard le soir, et que l’entreprise est donc en concurrence avec le sommeil. <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">Saisissez <em>le jour.</em></h2>
+    <p class="eyebrow">Pas seulement la nuit</p>
+    <h3 id="day">Les fils prennent aussi la journée.</h3>
+    <p class="intro">Extra Blocker peut les fermer pendant que vous travaillez ou étudiez, pas seulement à l’heure de dormir.</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4,8 heures</p><p>par jour sur les réseaux sociaux pour l’adolescent moyen aux États-Unis. <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40 %</p><p>des adolescents américains disent être en ligne presque en permanence. Il y a dix ans, c’était 24 pour cent. <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11 %</p><p>des élèves de 11 à 15 ans dans 44 pays et régions montraient en 2022 des signes d’usage problématique des réseaux sociaux, contre 7 pour cent en 2018. <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">OMS Europe, 2024</a></p></div>
+      <div class="stat"><p class="num">47 secondes</p><p>c’est le temps moyen pendant lequel l’attention restait sur un écran avant de passer à un autre, dans les études de Gloria Mark de 2016 à 2020. En 2003, c’était deux minutes et demie. <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">La recherche la plus récente va dans le même sens. Une synthèse de 71 études portant sur près de 100 000 participants a conclu en 2025 que regarder davantage de vidéos courtes va de pair avec une attention plus faible et un moins bon contrôle des impulsions. <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">Interruptions</p>
+    <h2 id="attention-title">Qu’est-ce qui vous détourne ?</h2>
+    <p>Le psychiatre Anders Hansen a remarqué que dès qu’un livre devenait difficile, il attrapait son téléphone. Dans une chronique pour Svenska Dagbladet, il décrit ce qui a marché pour lui. <strong>Il a laissé son téléphone dans une autre pièce et a pu lire comme avant.</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen, Svenska Dagbladet, 2024, En suédois</a>
+    <p>Même une notification que vous ignorez peut briser votre concentration. Dans une expérience, les participants réussissaient moins bien une tâche d’attention quand leur téléphone vibrait ou sonnait, même s’ils ne le prenaient jamais.</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart et ses collègues, Journal of Experimental Psychology: Human Perception and Performance, 2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">Du temps pour se concentrer</p>
+    <h2 id="access-title">Qu’est-ce qui change quand vous vérifiez moins souvent ?</h2>
+    <p>Dans une expérience de terrain avec 237 personnes, certaines ont reçu leurs notifications regroupées trois fois par jour au lieu de les recevoir au fil de l’eau. <strong>Elles se sont senties plus attentives, de meilleure humeur et plus maîtresses de leur téléphone, et ont déclaré moins de stress.</strong></p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz et ses collègues, Computers in Human Behavior, 2019</a>
+    <p>Dans un autre essai randomisé, des chercheurs ont bloqué l’accès à internet sur les smartphones pendant deux semaines. Les appels, les SMS et internet sur ordinateur restaient disponibles. En moyenne, les participants ont mieux réussi un test d’attention soutenue et ont déclaré une meilleure santé mentale et un meilleur bien-être.</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo et ses collègues, PNAS Nexus, 2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">Concentration et flow</p>
+    <h2 id="focus-title">Le temps d’aller au bout d’une idée</h2>
+    <p>Dans Deep Work, Cal Newport explique comment aborder une tâche difficile en lui consacrant toute son attention, sans interruption.</p>
+    <p>Au début, vous relisez trois fois le même paragraphe. Puis tout s’éclaire et vous oubliez le temps.</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport, Deep Work, 2016</a>
+    <details>
+      <summary>Études sur la concentration</summary>
+      <p>Avant de commencer, décidez ce que vous ferez quand l’envie viendra, par exemple « si je veux ouvrir YouTube, j’écris encore une phrase ». Dans 94 études, ce genre de plan a nettement aidé les gens à atteindre leurs objectifs.</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer et Sheeran, Advances in Experimental Social Psychology, 2006</a>
+      <p>Avant de vous lever, notez où reprendre. Dans quatre études, un bref plan de ce type a aidé les gens à se concentrer sur la suite quand le temps manquait.</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy et Glomb, Organization Science, 2018</a>
+      <p>Quand des chercheurs ont demandé à 124 adultes de consulter leurs e-mails au plus trois fois par jour pendant une semaine, ils se sont sentis moins stressés que pendant une semaine sans limites.</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev et Dunn, Computers in Human Behavior, 2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">La volonté ne suffit pas.</h2>
+    <p>De l’autre côté de l’écran, des entreprises gagnent de l’argent à chaque minute où vous restez. À une heure du matin, vous êtes fatigué. L’algorithme, lui, ne l’est jamais.</p>
+    <p>Ulysse savait qu’il ne résisterait pas au chant des sirènes. Alors il s’est fait attacher au mât avant de l’entendre.</p>
+    <p class="punch">Extra Blocker est le contrepoids. Vous décidez une fois, quand vous êtes reposé, et l’ordinateur s’y tient.</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">Une nuit avec Extra Blocker</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">Le jour</p>
+        <h3>Décidez quand vous êtes reposé.</h3>
+        <p>Dessinez la semaine une fois. Les listes s’activent et se désactivent ensuite toutes seules, nuit après nuit, et les apps d’une liste se ferment avec un avertissement cinq minutes avant.</p>
+      </div>
+      <a class="screenshot" data-replay="Rejouer" href="../images/app/fr-schedule.png?v=2e8c8548863b" aria-label="Agrandir la capture d’écran. L’app Extra Blocker avec une liste qui bloque la nuit 22:00 → 06:00"><img src="../images/app/fr-schedule.png?v=2e8c8548863b" alt="L’app Extra Blocker avec une liste qui bloque la nuit 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Vue d’ensemble</span>
+      <span>Protection DNS</span>
+      <small>Listes</small>
+      <span>Evening scroll</span><span>Workday</span><span>Nuit</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Nuit</strong>
+    <div class="film-tabs"><span>Sites web</span><span>Apps</span><b>Horaire</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>Lun</small><i></i></span><span style="--column:1"><small>Mar</small><i></i></span><span style="--column:2"><small>Mer</small><i></i></span><span style="--column:3"><small>Jeu</small><i></i></span><span style="--column:4"><small>Ven</small><i></i></span><span style="--column:5"><small>Sam</small><i></i></span><span style="--column:6"><small>Dim</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Rejouer" href="../images/app/fr-padlock.png?v=19bef9f9b7be" aria-label="Agrandir la capture d’écran. La liste Evening scroll avec youtube.com, tiktok.com et reddit.com"><img src="../images/app/fr-padlock.png?v=19bef9f9b7be" alt="La liste Evening scroll avec youtube.com, tiktok.com et reddit.com" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Vue d’ensemble</span>
+      <span>Protection DNS</span>
+      <small>Listes</small>
+      <span>Evening scroll</span><span>Workday</span><span>Nuit</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>Sites web</b><span>Apps</span><span>Horaire</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>Bloquer</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Le soir</p>
+        <h3>Facile à bloquer. Difficile à défaire.</h3>
+        <p>Vous pouvez toujours ajouter un site web. Retirer quoi que ce soit demande un administrateur, et le cadenas se referme au bout de 15 minutes.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Rejouer" href="../images/app/fr-evening.png?v=d4af2f14bcfa" aria-label="Agrandir la capture d’écran. La vue d’ensemble à 1 h 20 du matin avec trois listes, dont deux bloquent"><img src="../images/app/fr-evening.png?v=d4af2f14bcfa" alt="La vue d’ensemble à 1 h 20 du matin avec trois listes, dont deux bloquent" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Vue d’ensemble</span>
+      <span>Protection DNS</span>
+      <small>Listes</small>
+      <span>Evening scroll</span><span>Workday</span><span>Nuit</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Vue d’ensemble</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com est bloqué par Nuit<br><b>Bloque maintenant, libère à 06:00</b></div>
+    <div class="film-row">Nuit<b>Bloque</b></div>
+    <div class="film-row">Workday<b>Accessible</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">À 1 h 20</p>
+        <h3>Tout ce qui vous tient éveillé est fermé.</h3>
+        <p>Demandez à l’app pourquoi youtube.com ne s’ouvre pas, elle vous dit quelles listes l’arrêtent.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Rejouer" href="../images/app/fr-protection.png?v=69ce74605e8f" aria-label="Agrandir la capture d’écran. La page Protection DNS avec les protections et la liste des services DNS"><img src="../images/app/fr-protection.png?v=69ce74605e8f" alt="La page Protection DNS avec les protections et la liste des services DNS" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Vue d’ensemble</span>
+      <span>Protection DNS</span>
+      <small>Listes</small>
+      <span>Evening scroll</span><span>Workday</span><span>Nuit</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Protection DNS</strong>
+    <div class="film-check"><i>✓</i>Le DNS de l’ordinateur passe par Extra Blocker</div>
+    <div class="film-hint">DNS chiffré qui pourrait sinon contourner Extra Blocker. Bloqué jour et nuit.</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Toute la nuit</p>
+        <h3>Aucun autre navigateur n’y change rien.</h3>
+        <p>Le blocage s’applique à toutes les apps et à tous les navigateurs, y compris ceux intégrés à d’autres apps. Les services DNS connus qui pourraient le contourner sont fermés jour et nuit.</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> Les listes se relâchent toutes seules. Vous avez dormi.</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">Avant la première nuit</p>
+      <h3>Deux comptes sur le même ordinateur</h3>
+      <p>Le cadenas n’est jamais plus solide que le mot de passe de l’administrateur. Donnez donc deux comptes à l’ordinateur et gardez l’un d’eux hors de portée.</p>
+      <ol>
+        <li><b>Un compte standard</b> pour tout le reste, chaque jour. Il peut ajouter des blocages mais pas les retirer, et il ne peut pas désinstaller Extra Blocker.</li>
+        <li><b>Un compte administrateur</b> avec un long mot de passe que vous ne connaissez pas par cœur. Lui seul peut ouvrir le cadenas, retirer un blocage ou désinstaller Extra Blocker.</li>
+        <li><b>Gardez le mot de passe hors de portée la nuit.</b> Utilisez une messagerie bloquée la nuit, rangez une copie au grenier ou confiez-la à un proche. Assurez-vous de pouvoir le récupérer au besoin.</li>
+      </ol>
+      <p><a href="documentation.html#padlock">En savoir plus sur le cadenas</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">Commencez ce soir</p>
+    <h2 id="install-title">Installer Extra Blocker</h2>
+
+    <div class="tabs" role="tablist" aria-label="Votre appareil">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+      <button type="button" role="tab" id="tab-mobile" aria-controls="mobile" aria-selected="false" tabindex="-1">Mobile</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-macos.pkg">Télécharger pour Mac</a><small>macOS 12 ou plus récent</small></p>
+      </div>
+      <p>Double-cliquez sur le fichier une fois téléchargé. macOS l’arrête la première fois, car il n’est pas signé par Apple. Ouvrez alors Réglages Système, Confidentialité et sécurité et cliquez sur Ouvrir quand même.</p>
+      <p class="or"><span>ou</span></p>
+      <h3>Installer en une ligne</h3>
+      <ol class="steps">
+        <li>Appuyez sur ⌘ et la barre d’espace, tapez <b>Terminal</b> et appuyez sur Retour.</li>
+        <li>Copiez la ligne, collez-la avec ⌘ V et appuyez sur Retour.</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang fr</code><button class="copy" type="button" data-copied="Copié" data-selected="Sélectionné">Copier</button></div>
+      <p>Vous voyez ce qui va être fait avant tout changement. Le mot de passe ne s’affiche pas quand vous le tapez. C’est normal.</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-windows-amd64.zip">Télécharger pour Windows</a><small>Windows 10 ou 11 en 64 bits</small></p>
+      </div>
+      <p>Décompressez tout le dossier et double-cliquez sur Install.cmd. Si Windows vous avertit, vous pouvez choisir de l’exécuter quand même.</p>
+      <p class="or"><span>ou</span></p>
+      <h3>Installer en une ligne</h3>
+      <ol class="steps">
+        <li>Ouvrez Démarrer, tapez <b>PowerShell</b> et appuyez sur Entrée.</li>
+        <li>Copiez la ligne, collez-la avec Ctrl V et appuyez sur Entrée.</li>
+      </ol>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang fr"</code><button class="copy" type="button" data-copied="Copié" data-selected="Sélectionné">Copier</button></div>
+      <p>Windows demande un administrateur. Vous voyez ensuite ce qui va être fait, et rien ne change tant que vous n’avez pas répondu o.</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="tabs" role="tablist" aria-label="Distribution Linux">
+        <button type="button" role="tab" id="tab-ubuntu" aria-controls="ubuntu" aria-selected="true">Ubuntu, Debian, Mint</button>
+        <button type="button" role="tab" id="tab-fedora" aria-controls="fedora" aria-selected="false" tabindex="-1">Fedora</button>
+        <button type="button" role="tab" id="tab-arch" aria-controls="arch" aria-selected="false" tabindex="-1">Arch et autres</button>
+      </div>
+      <div class="panel on" id="ubuntu" role="tabpanel" aria-labelledby="tab-ubuntu">
+        <h4 class="nojs">Ubuntu, Debian, Mint</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.deb">Télécharger pour Linux</a><small>Ubuntu 24.04, Debian 13, Linux Mint 22 ou plus récent, 64 bits</small></p>
+        </div>
+        <p>Ouvrez le fichier et cliquez sur Installer. Ouvrez ensuite Extra Blocker depuis le menu des applications.</p>
+        <p class="or"><span>ou</span></p>
+      </div>
+      <div class="panel" id="fedora" role="tabpanel" aria-labelledby="tab-fedora">
+        <h4 class="nojs">Fedora</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.rpm">Télécharger pour Linux</a><small>Fedora 45 ou plus récent, 64 bits</small></p>
+        </div>
+        <p>Ouvrez le fichier et cliquez sur Installer. Ouvrez ensuite Extra Blocker depuis le menu des applications.</p>
+        <p class="or"><span>ou</span></p>
+      </div>
+      <div class="panel" id="arch" role="tabpanel" aria-labelledby="tab-arch">
+        <h4 class="nojs">Arch et autres</h4>
+        <p>Utilisez la ligne ci-dessous. Elle fonctionne sur Arch, Manjaro et les autres systèmes avec systemd et nftables.</p>
+      </div>
+      <h3>Installer en une ligne</h3>
+      <ol class="steps">
+        <li>Ouvrez un <b>terminal</b>, souvent avec Ctrl, Alt et T.</li>
+        <li>Copiez la ligne, collez-la avec Ctrl, Maj et V et appuyez sur Entrée.</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang fr</code><button class="copy" type="button" data-copied="Copié" data-selected="Sélectionné">Copier</button></div>
+      <p>Vous voyez ce qui va être fait avant tout changement. Le mot de passe ne s’affiche pas quand vous le tapez. C’est normal.</p>
+    </div>
+
+    <div class="panel" id="mobile" role="tabpanel" aria-labelledby="tab-mobile">
+      <h3 class="nojs">Mobile</h3>
+      <p>Extra Blocker est conçu pour l’ordinateur. Voici ce que vous pouvez faire sur votre téléphone.</p>
+      <h3>Android</h3>
+      <p>Sur Android, Lock Me Out est recommandé. Cette app verrouille les apps et les sites web.</p>
+      <div class="get">
+        <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.teqtic.lockmeout">Lock Me Out sur Google Play</a><small>Gratuit, avec achats intégrés. Une app indépendante de TEQTIC.</small></p>
+      </div>
+      <h3>iPhone</h3>
+      <p>Il n’y a pas de blocage aussi strict. Avec Temps d’écran, vous pouvez fixer des limites, mais aussi les supprimer vous-même.</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#pause-blocking">Suspendre le blocage</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="Liens">
+      <a href="documentation.html">Documentation</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">Versions</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">Licence</a>
+    </nav>
+    <p>Logiciel libre sous licence MIT. <span class="machine">Traduction automatique. <a href="https://github.com/3h4/extrablocker/issues/new?labels=translation&title=Translation%20(fr)%3A%20">Signaler une erreur de traduction</a></span></p>
+    <small>Images de la Terre par NASA Earth Observatory. <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>, <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> et <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">nuages</a>.</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Capture d’écran de l’app">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="Adapter à l’écran">Agrandir</button>
+    <button type="button" id="dismiss" autofocus>Fermer</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

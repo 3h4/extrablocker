@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>Extra Blocker blockerar webbplatser för hela datorn enligt dina scheman, också i webbläsarna som är inbyggda i andra appar.</p>
+<p>Det här händer när du installerar:</p>
+<ul>
+<li>Programmen <code>extrablocker</code> och <code>extrablockerd</code> läggs i /usr/local/bin och appen i Program.</li>
+<li>Tjänsten startar och blir datorns DNS, men först när den har svarat på en hälsokontroll. De gamla DNS-inställningarna sparas innan.</li>
+<li>En profil som stänger av säker DNS i webbläsarna öppnas. Godkänn den i Systeminställningar under Integritet och säkerhet, Profiler, eller i nyare macOS under Allmänt, Enhetshantering.</li>
+<li>Apparna i en lista stängs när listan börjar. Fem minuter innan kommer en notis, så att du hinner spara.</li>
+</ul>
+<p>Om något går fel ger det här kommandot tillbaka DNS direkt, även om installationen är trasig:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

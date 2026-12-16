@@ -1,0 +1,17 @@
+# Builds the Linux desktop app, for the processor in ARCH, on an Intel or AMD computer.
+# Ubuntu 24.04 is old enough that the app also starts on Debian 13 and newer systems.
+FROM docker.io/library/ubuntu:24.04
+ARG ARCH=amd64
+ENV DEBIAN_FRONTEND=noninteractive
+RUN if [ "$ARCH" = arm64 ]; then \
+        dpkg --add-architecture arm64 && \
+        sed -i 's/^Types: deb$/Types: deb\nArchitectures: amd64/' /etc/apt/sources.list.d/ubuntu.sources && \
+        printf 'Types: deb\nArchitectures: arm64\nURIs: http://ports.ubuntu.com/ubuntu-ports\nSuites: noble noble-updates noble-security\nComponents: main universe\nSigned-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg\n' > /etc/apt/sources.list.d/arm64.sources && \
+        extra="gcc-aarch64-linux-gnu libc6-dev-arm64-cross python3 python3-packaging libglib2.0-dev-bin gobject-introspection"; \
+    else extra="gcc libc6-dev"; fi && \
+    apt-get update && apt-get install -y --no-install-recommends ca-certificates curl pkg-config rpm $extra \
+        libgtk-3-dev:$ARCH libwebkit2gtk-4.1-dev:$ARCH
+RUN curl -fsSLo /tmp/go.tgz https://go.dev/dl/go1.27.5.linux-amd64.tar.gz && \
+    echo "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91  /tmp/go.tgz" | sha256sum -c && \
+    tar -C /usr/local -xzf /tmp/go.tgz && rm /tmp/go.tgz
+ENV PATH=/usr/local/go/bin:/usr/sbin:/usr/bin:/sbin:/bin

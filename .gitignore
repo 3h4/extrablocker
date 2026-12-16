@@ -1,0 +1,23 @@
+# Built files. The packages are published on GitHub Releases, not kept in git.
+/build/
+/dist/
+/app/build/
+
+# macOS folder settings
+.DS_Store
+
+# Local settings for Claude and other tools
+/.claude/
+
+# A Cold Turkey export holds someone's own lists and stays out of the repo
+*.ctbbl
+
+# Personal instructions for coding agents, kept on this computer only
+/AGENTS.md
+
+# Local landing page experiments and snapshots
+/previews/
+/landing-page-archive/
+
+# Old code and earlier versions, kept on this computer only
+/archive/

@@ -1,0 +1,14 @@
+#!/bin/sh
+# Extra Blocker: runs as root after the package has put the files in place. The Go
+# installer does the real work, the same steps as `sudo extrablocker install`, and
+# everything it prints ends up in /var/log/install.log.
+set -e
+DIR="/Library/Application Support/ExtraBlocker/installer.noindex"
+# Installer sets COMMAND_LINE_INSTALL when it runs in a terminal. install.sh then opens
+# the app itself, in the language of its line.
+open=""
+if [ -n "${COMMAND_LINE_INSTALL:-}" ]; then open=--no-open; fi
+# shellcheck disable=SC2086
+"$DIR/extrablocker" install --from "$DIR" --yes $open
+rm -rf "$DIR"
+exit 0

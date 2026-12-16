@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>Extra Blocker bloquea sitios web para todo el ordenador según tus horarios, también en los navegadores integrados en otras apps.</p>
+<p>Esto pasa al instalar:</p>
+<ul>
+<li>Los programas <code>extrablocker</code> y <code>extrablockerd</code> van a /usr/local/bin, y la app a Aplicaciones.</li>
+<li>El servicio arranca y pasa a ser el DNS del ordenador, pero solo después de responder a una comprobación de salud. Los ajustes de DNS anteriores se guardan antes.</li>
+<li>Se abre un perfil que desactiva el DNS seguro en los navegadores. Apruébalo en Ajustes del Sistema en Privacidad y seguridad, Perfiles, o en macOS más reciente en General, Gestión de dispositivos.</li>
+<li>Las apps de una lista se cierran cuando empieza la lista. Cinco minutos antes llega una notificación, para que tengas tiempo de guardar.</li>
+</ul>
+<p>Si algo sale mal, este comando devuelve el DNS enseguida, aunque la instalación esté rota:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>

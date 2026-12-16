@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="{{@lang}}" data-root="{{@root}}" data-page="{{@page}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{doc.title}}</title>
+<meta name="description" content="{{doc.description}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="{{@canonical}}">
+<meta property="og:title" content="{{@socialTitle}}">
+<meta property="og:description" content="{{@socialDescription}}">
+<meta property="og:image" content="{{@socialImage}}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{@socialTitle}}">
+<meta name="twitter:description" content="{{@socialDescription}}">
+<meta name="twitter:image" content="{{@socialImage}}">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="{{@root}}apple-touch-icon.png">
+<link rel="manifest" href="{{@root}}site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="{{@root}}icon.png">
+<link rel="stylesheet" href="{{@root}}{{@style}}">
+{{@alternates}}
+<script>document.documentElement.classList.add('js')</script>
+<script src="{{@root}}{{@script}}" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="{{@home}}"><img src="{{@root}}icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="{{nav.label}}">
+      <a class="hide-small" href="{{@docs}}" aria-current="page">{{nav.docs}}</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      {{@langmenu}}
+      <a class="btn btn-small" href="{{@home}}#install">{{nav.install}}</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <h1>{{nav.docs}}</h1>
+  <p class="lead">{{doc.lead}}</p>
+  <ul class="toc" aria-label="{{doc.toc}}">
+    <li><a href="#install">{{doc.install}}</a></li>
+    <li><a href="#after-installing">{{doc.after}}</a></li>
+    <li><a href="#padlock">{{doc.padlock}}</a></li>
+    <li><a href="#how-it-works">{{doc.how}}</a></li>
+    <li><a href="#pause-blocking">{{doc.trouble}}</a></li>
+    <li><a href="#uninstall">{{doc.uninstall}}</a></li>
+    <li><a href="#terminal">{{doc.terminal}}</a></li>
+    <li><a href="#requirements">{{doc.requirements}}</a></li>
+    <li><a href="#privacy">{{doc.privacy}}</a></li>
+  </ul>
+
+  <h2 id="install">{{doc.install}}</h2>
+  <h3>Mac</h3>
+  <div class="get">
+    <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+    <p><a class="btn" href="{{@packages}}macos.pkg">{{install.get.mac}}</a><small>{{install.needs.mac}}</small></p>
+  </div>
+  <p>{{install.open.mac}}</p>
+  <h4>{{install.line}}</h4>
+  <ol class="steps">
+    <li>{{install.step.mac}}</li>
+    <li>{{install.paste.mac}}</li>
+  </ol>
+  <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang {{@code}}</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <p>{{install.then.unix}}</p>
+  <h3>Windows</h3>
+  <div class="get">
+    <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+    <p><a class="btn" href="{{@packages}}windows-amd64.zip">{{install.get.windows}}</a><small>{{install.needs.windows}}</small></p>
+  </div>
+  <p>{{install.open.windows}}</p>
+  <h4>{{install.line}}</h4>
+  <ol class="steps">
+    <li>{{install.step.windows}}</li>
+    <li>{{install.paste.windows}}</li>
+  </ol>
+  <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang {{@code}}"</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <p>{{install.then.windows}}</p>
+  <h3>Linux</h3>
+  <h4>Ubuntu, Debian, Mint</h4>
+  <div class="get">
+    <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+    <p><a class="btn" href="{{@packages}}linux.deb">{{install.get.linux}}</a><small>{{install.needs.deb}}</small></p>
+  </div>
+  <h4>Fedora</h4>
+  <div class="get">
+    <img src="{{@root}}icon-192.png" alt="" width="76" height="76">
+    <p><a class="btn" href="{{@packages}}linux.rpm">{{install.get.linux}}</a><small>{{install.needs.rpm}}</small></p>
+  </div>
+  <p>{{install.open.linux}}</p>
+  <h4>{{install.distro.other}}</h4>
+  <p>{{install.other}}</p>
+  <h4>{{install.line}}</h4>
+  <ol class="steps">
+    <li>{{install.step.linux}}</li>
+    <li>{{install.paste.linux}}</li>
+  </ol>
+  <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang {{@code}}</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <p>{{install.then.unix}}</p>
+  <h3>{{doc.install.line.h}}</h3>
+  <p>{{doc.install.unix.p1}}</p>
+  <p>{{doc.install.unix.p2}}</p>
+  <h3>{{doc.install.mac.h}}</h3>
+  <ul>
+    <li>{{doc.install.mac.1}}</li>
+    <li>{{doc.install.mac.2}}</li>
+    <li>{{doc.install.mac.3}}</li>
+    <li>{{doc.install.mac.4}}</li>
+  </ul>
+  <h3 id="download">{{foot.releases}}</h3>
+  <p>{{doc.download.p}}</p>
+  <p><a href="https://github.com/3h4/extrablocker/releases/latest">{{doc.download.latest}}</a></p>
+
+  <h2 id="after-installing">{{doc.after}}</h2>
+  <p>{{doc.after.p}}</p>
+  <ol>
+    <li>{{doc.after.1}}</li>
+  </ol>
+
+  <h2 id="padlock">{{doc.padlock}}</h2>
+  <p>{{doc.padlock.p}}</p>
+  <div class="shots">
+    <figure><img src="{{@root}}{{shot:locked}}" alt="" {{size:locked}} loading="lazy"><figcaption>{{doc.padlock.locked}}</figcaption></figure>
+    <figure><img src="{{@root}}{{shot:unlocked}}" alt="" {{size:unlocked}} loading="lazy"><figcaption>{{doc.padlock.unlocked}}</figcaption></figure>
+  </div>
+  <p>{{doc.padlock.open}}</p>
+  <p>{{doc.padlock.tip}}</p>
+  <p>{{doc.padlock.tip2}}</p>
+
+  <h2 id="how-it-works">{{doc.how}}</h2>
+  <p>{{doc.how.p}}</p>
+  <h3>{{doc.how.known.h}}</h3>
+  <p>{{doc.how.known}}</p>
+  <h3>{{doc.how.browser.h}}</h3>
+  <p>{{doc.how.browser}}</p>
+  <h3>{{doc.how.firewall.h}}</h3>
+  <p>{{doc.how.firewall}}</p>
+  <figure class="shot"><img src="{{@root}}{{shot:checks}}" alt="{{story.4.alt}}" {{size:checks}} loading="lazy"></figure>
+
+  <span id="if-something-goes-wrong" aria-hidden="true"></span>
+  <h2 id="pause-blocking">{{doc.trouble}}</h2>
+  <p>{{doc.trouble.p}}</p>
+  <div class="cmd"><code>sudo extrablocker stop</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <p class="note">{{doc.sudo}}</p>
+  <p class="note">{{doc.trouble.windows}}</p>
+  <div class="cmd"><code>&amp; "C:\Program Files\ExtraBlocker\extrablocker.exe" stop</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+
+  <h2 id="uninstall">{{doc.uninstall}}</h2>
+  <p>{{doc.uninstall.p}}</p>
+
+  <h2 id="terminal">{{doc.terminal}}</h2>
+  <p>{{doc.terminal.p}}</p>
+  <div class="cmd"><code>extrablocker</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <p>{{doc.terminal.direct}}</p>
+  <table>
+    <tr><td><code>extrablocker status</code></td><td>{{doc.terminal.1}}</td></tr>
+    <tr><td><code>extrablocker why youtube.com</code></td><td>{{doc.terminal.2}}</td></tr>
+    <tr><td><code>extrablocker add reddit.com --list {{mock.night}}</code></td><td>{{doc.terminal.3}}</td></tr>
+    <tr><td><code>extrablocker remove reddit.com --list {{mock.night}}</code></td><td>{{doc.terminal.4}}</td></tr>
+    <tr><td><code>extrablocker edit</code></td><td>{{doc.terminal.5}}</td></tr>
+    <tr><td><code>extrablocker help</code></td><td>{{doc.terminal.6}}</td></tr>
+  </table>
+  <p class="note">{{doc.terminal.windows}}</p>
+  <h3>{{doc.padlock}}</h3>
+  <p>{{doc.terminal.lock}}</p>
+  <div class="cmd"><code>sudo extrablocker unlock</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <p class="note">{{doc.sudo}}</p>
+  <h3>{{doc.how.firewall.h}}</h3>
+  <p>{{doc.terminal.firewall}}</p>
+  <div class="cmd"><code>sudo extrablocker protect apply --firewall</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+  <h3>{{doc.uninstall}}</h3>
+  <p>{{doc.terminal.uninstall}}</p>
+  <div class="cmd"><code>sudo extrablocker uninstall</code><button class="copy" type="button" data-copied="{{copied}}" data-selected="{{selected}}">{{copy}}</button></div>
+
+  <h2 id="requirements">{{doc.requirements}}</h2>
+  <ul>
+    <li>{{doc.req.mac}}</li>
+    <li>{{doc.req.windows}}</li>
+    <li>{{doc.req.linux}}</li>
+    <li>{{doc.req.mobile}}</li>
+  </ul>
+
+  <h2 id="privacy">{{doc.privacy}}</h2>
+  <p>{{doc.privacy.p}}</p>
+  <p class="note">{{doc.privacy.note}}</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="{{@home}}"><img src="{{@root}}icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="{{foot.label}}">
+      <a href="{{@docs}}">{{nav.docs}}</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">{{foot.releases}}</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">{{foot.license}}</a>
+    </nav>
+    <p>{{foot.free}}{{@machine}}</p>
+  </div>
+</footer>
+
+</body>
+</html>

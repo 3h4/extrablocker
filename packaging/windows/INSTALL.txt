@@ -1,0 +1,28 @@
+Extra Blocker for Windows
+
+Install
+  1. Unpack the whole folder.
+  2. Double click Install.cmd.
+  3. Windows asks for an administrator. Then you see what will happen, and
+     nothing changes until you answer yes.
+
+  The installer speaks the language of Windows. To choose another, run this
+  in PowerShell in the folder, with the language you want:
+  powershell -ExecutionPolicy Bypass -File install.ps1 -Lang de
+
+What is installed
+  The programs in C:\Program Files\ExtraBlocker and the app in the Start menu.
+  The service, which starts with Windows and becomes the computer's DNS only
+  after it has answered a health check. The old DNS settings are saved first.
+  A policy that turns off secure DNS in Chrome, Edge, Brave, Firefox and in
+  Windows itself.
+
+If something goes wrong
+  Open PowerShell as an administrator and run:
+  & "C:\Program Files\ExtraBlocker\extrablocker.exe" stop
+  It gives the DNS back at once, even when the installation is broken.
+
+Uninstall
+  & "C:\Program Files\ExtraBlocker\extrablocker.exe" uninstall
+
+This version is built but not yet tried on a real Windows computer.

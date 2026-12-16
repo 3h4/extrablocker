@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="sv" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>html{background:#030818}</style>
+<link rel="preload" as="image" href="../earth/first-frame.webp">
+<title>Extra Blocker</title>
+<meta name="description" content="Flödena är byggda för att du aldrig ska sluta. Extra Blocker stänger dem när det är dags att sova, i hela datorn och i varje webbläsare, också de som är inbyggda i andra appar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Extra Blocker">
+<meta property="og:url" content="https://3h4.github.io/extrablocker/sv/">
+<meta property="og:title" content="Extra Blocker">
+<meta property="og:description" content="Ta tillbaka natten. Extra Blocker stänger flödena när det är dags att sova, i hela datorn.">
+<meta property="og:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Extra Blocker">
+<meta name="twitter:description" content="Ta tillbaka natten. Extra Blocker stänger flödena när det är dags att sova, i hela datorn.">
+<meta name="twitter:image" content="https://3h4.github.io/extrablocker/images/social.jpg?v=95261e97859a">
+<meta name="twitter:image:alt" content="Extra Blocker. Take back the night. Fight against addictive algorithms.">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#0b1324">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../home.css?v=96d9218b7899">
+<link rel="alternate" hreflang="en" href="https://3h4.github.io/extrablocker/">
+<link rel="alternate" hreflang="sv" href="https://3h4.github.io/extrablocker/sv/">
+<link rel="alternate" hreflang="de" href="https://3h4.github.io/extrablocker/de/">
+<link rel="alternate" hreflang="ja" href="https://3h4.github.io/extrablocker/ja/">
+<link rel="alternate" hreflang="fr" href="https://3h4.github.io/extrablocker/fr/">
+<link rel="alternate" hreflang="es" href="https://3h4.github.io/extrablocker/es/">
+<link rel="alternate" hreflang="pt" href="https://3h4.github.io/extrablocker/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://3h4.github.io/extrablocker/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://3h4.github.io/extrablocker/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://3h4.github.io/extrablocker/">
+<link rel="canonical" href="https://3h4.github.io/extrablocker/sv/">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../site.js?v=c0d6aa943505" defer></script>
+<script src="../earth/earth.js?v=3a5f4d58a8da" defer></script>
+<script src="../home.js?v=95880f5c2820" defer></script>
+</head>
+<body id="home">
+<div class="space" aria-hidden="true" data-shader="../earth/earth.frag?v=cb2704602fb4" data-catalog="../earth/stars.bin?v=5bc73b99b178"
+  data-switches="../earth/switches.png?v=085ae786d308" data-day="../earth/day.webp?v=b9cd6074f300" data-night="../earth/night.webp?v=f518e0dcfe8b" data-clouds="../earth/clouds.webp?v=bb95d58bca3f"></div>
+<script>
+// Use the previous frame before the browser paints a reload halfway down the page.
+(() => {
+  const host = document.querySelector('.space')
+  const x = Math.min(1, Math.max(0, (innerWidth / innerHeight - .48) / 1.1))
+  host.style.setProperty('--offset', (.175 * x * x * (3 - 2 * x) - .175) * innerWidth + 'px')
+  try {
+    if (performance.getEntriesByType('navigation')[0]?.type !== 'reload') return
+    const frame = JSON.parse(sessionStorage.getItem('earth-frame'))
+    if (frame?.url !== location.href || frame.width !== innerWidth || frame.height !== innerHeight) return
+    host.classList.add('restoring')
+    host.style.backgroundImage = 'url("' + frame.image + '")'
+    host.style.setProperty('--first-light', frame.light)
+    document.body.style.setProperty('--morning', frame.theme)
+    document.body.classList.toggle('day-mode', Number(frame.theme) >= .52)
+    document.documentElement.style.setProperty('--progress', frame.progress)
+  } catch { /* The static poster also works without storage. */ }
+})()
+</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="28" height="28">Extra Blocker</a>
+    <nav aria-label="Sidan">
+      <a class="hide-small" href="documentation.html">Dokumentation</a>
+      <a class="hide-small" href="https://github.com/3h4/extrablocker">GitHub</a>
+      <details class="langs"><summary aria-label="Språk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Svenska</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../sv/index.html" hreflang="sv" lang="sv" data-lang="sv" aria-current="true">Svenska</a></li><li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../pt/index.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="../zh/index.html" hreflang="zh" lang="zh" data-lang="zh">简体中文</a></li><li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li></ul></details>
+      <a class="btn btn-small" href="#install">Installera</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>Ta <span class="moonlit">tillbaka</span> <span class="gold">natten.</span></h1>
+      <p class="lead">Du skulle bara se en video. Nu är klockan över midnatt. Med Extra Blocker kan du stänga av Facebook, Instagram, TikTok, YouTube, X, LinkedIn och andra flöden på hela datorn. <span class="tagline">Skydda din uppmärksamhet mot beroendeframkallande algoritmer.</span></p>
+      <div class="actions">
+        <a class="btn" href="#install"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Installera gratis</a>
+        <a class="btn btn-ghost" href="#a-night">Se hur det fungerar</a>
+      </div>
+      <p class="free">Öppen källkod för Mac, Windows och Linux</p>
+    </div>
+
+    <a class="scroll" href="#why"><span>↓</span> Skrolla mot soluppgången</a>
+  </div>
+</section>
+
+<section class="why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="argument">
+      <p class="eyebrow">Varför det är så svårt att sluta</p>
+      <h2 id="why">Vem tjänar på<br>en video till?</h2>
+      <p class="intro">Tobaksbolagen sålde cigaretter i årtionden trots att de visste att nikotin skapade beroende. Hur får man människor att tillbringa så mycket tid som möjligt på Facebook? Enligt Sean Parker, bolagets första president, var det en fråga som styrde utvecklingen från början. Han berättade 2017 att han och andra i branschen förstod att de utnyttjade en mänsklig sårbarhet och ändå fortsatte. <a class="src" href="https://www.cbsnews.com/news/sean-parker-facebook-takes-advantage-of-vulnerability-in-human-psychology/">CBS News, 2017</a></p>
+      <p class="intro">Ju längre någon stannar i flödet, desto fler annonser kan företaget visa. Av Metas intäkter på <b>201 miljarder dollar</b> under 2025 kom <b>196 miljarder</b> från annonser. Samma år drog YouTube in över <b>60 miljarder dollar</b> på annonser och prenumerationer tillsammans. <a class="src" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Meta, 2026</a> <a class="src" href="https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/">Alphabet, 2026</a></p>
+    </div>
+
+    <div class="hooks">
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c-2-2.6-3.8-4-6-4a4 4 0 0 0 0 8c2.2 0 4-1.4 6-4zm0 0c2 2.6 3.8 4 6 4a4 4 0 0 0 0-8c-2.2 0-4 1.4-6 4z"/></svg>
+        <h3>Oändlig scroll</h3>
+        <p>När du närmar dig slutet av sidan laddas fler inlägg. Det naturliga tillfället att stanna upp försvinner. Den som uppfann funktionen <a href="https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation">vill i dag avskaffa den</a>.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg>
+        <h3>Automatisk uppspelning</h3>
+        <p>Förr behövde du välja nästa video. Nu behöver du ofta göra något för att den inte ska börja spela.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16V11a6 6 0 0 0-12 0v5l-2 2h16zM10 20.5a2 2 0 0 0 4 0"/></svg>
+        <h3>Notiser</h3>
+        <p>Du har lagt undan telefonen. Så hörs ett pling, eller så ser du en röd siffra på skärmen.</p>
+      </div>
+      <div class="hook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12H9c5 0 2-7 7.5-7M9 12c5 0 2 7 7.5 7"/></svg>
+        <h3>Rekommendationer</h3>
+        <p>Det du tittar på påverkar vad algoritmen visar härnäst och tränar den att bli bättre. Varje ny rekommendation ger dig ännu ett skäl att stanna. <strong class="hook-end">Du är fast och kan inte kämpa mot algoritmen.</strong></p>
+      </div>
+    </div>
+
+    <div class="court">
+      <p>Det tog årtionden innan tobaksbolagen fick stå till svars. För teknikbolagen har det bara börjat.</p>
+      <p>I februari 2026 bedömde EU-kommissionen preliminärt att TikToks beroendeframkallande utformning stred mot EU:s lag om digitala tjänster. Kommissionen pekade bland annat på det oändliga flödet, automatisk uppspelning och notiser. TikTok avvisade bedömningen. <a class="src" href="https://digital-strategy.ec.europa.eu/sv/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act">EU-kommissionen</a></p>
+      <p>Vid en rättegång i Los Angeles berättade en kvinna på 20 år att hon började använda YouTube när hon var sex år och blev beroende redan som barn. I mars 2026 fann en jury att Meta och YouTube hade varit vårdslösa när de utformade eller drev sina tjänster. Juryn bedömde att det i väsentlig grad bidrog till hennes skador och beslutade att hon skulle få sex miljoner dollar i skadestånd. Då väntade tusentals liknande mål. <a class="src" href="https://abc7.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/">ABC7 Los Angeles</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cost" aria-labelledby="sleep">
+  <div class="wrap cost-in">
+    <div class="clock" aria-hidden="true">
+      <span class="time" dir="ltr">01:47</span>
+      <span class="note">Bara en video till.</span>
+    </div>
+    <div class="cost-text">
+      <p class="eyebrow">Sömnen</p>
+      <h2 id="sleep">Klockan blir ett. Sedan två.</h2>
+      <p>Du tittar på klockan. Om du somnar precis nu kan du fortfarande få sex timmars sömn. Då börjar nästa video.</p>
+      <p>I en belgisk studie med 844 vuxna såg forskarna ett samband mellan att använda mobilen i sängen, sova sämre och känna sig tröttare. <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26688552/">Exelmans och Van den Bulck, 2016</a></p>
+      <p>När Netflix dåvarande vd Reed Hastings 2017 talade om vilka som konkurrerade med Netflix nämnde han sömnen. <a class="src" href="https://www.entrepreneur.com/business-news/netflix-our-biggest-competitor-is-sleep/293004">Entrepreneur</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="day">
+  <div class="wrap">
+    <h2 id="Catch">Fånga <em>dagen.</em></h2>
+    <p class="eyebrow">Inte bara på natten</p>
+    <h3 id="day">Flödena tar dagen också.</h3>
+    <p class="intro">Extra Blocker kan stänga dem när du ska jobba eller plugga, inte bara när du ska sova.</p>
+    <div class="stats">
+      <div class="stat"><p class="num">4,8 timmar</p><p>om dagen ägnade amerikanska tonåringar i genomsnitt åt sociala medier i Gallups undersökning. <a class="src" href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a></p></div>
+      <div class="stat"><p class="num">40 %</p><p>av tonåringarna i USA uppgav 2025 att de var uppkopplade nästan hela tiden. Tio år tidigare var andelen 24 procent. <a class="src" href="https://www.pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/">Pew Research Center, 2025</a></p></div>
+      <div class="stat"><p class="num">11 %</p><p>av eleverna i åldern 11 till 15 år visade tecken på problematisk användning av sociala medier 2022. Undersökningen omfattade 44 länder och regioner. År 2018 var andelen 7 procent. <a class="src" href="https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health">WHO Europa, 2024</a></p></div>
+      <div class="stat"><p class="num">47 sekunder</p><p>gick det i genomsnitt innan deltagarna bytte fokus på skärmen i Gloria Marks studier från 2016 till 2020. År 2003 var motsvarande tid två och en halv minut. <a class="src" href="https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024">University of California, 2024</a></p></div>
+    </div>
+    <p class="research">Den senaste forskningen pekar åt samma håll. En sammanställning av 71 studier med nästan 100 000 deltagare kom 2025 fram till att mer tittande på korta videor hänger ihop med sämre uppmärksamhet och sämre impulskontroll. <a class="src" href="https://doi.org/10.1037/bul0000498">Psychological Bulletin, 2025</a></p>
+  </div>
+</section>
+
+<div class="day-reading">
+<section class="focus evidence" id="research" aria-labelledby="attention-title">
+  <div class="wrap">
+    <p class="eyebrow">Avbrott</p>
+    <h2 id="attention-title">När boken blir svår</h2>
+    <p>I en krönika i Svenska Dagbladet beskriver psykiatern Anders Hansen hur handen sökte sig till telefonen så fort han kom till ett svårt stycke i en bok. <strong>När han lade telefonen i ett annat rum kunde han läsa som förut.</strong></p>
+    <a class="src" hreflang="sv" href="https://www.svd.se/a/0VG700/anders-hansens-knep-sa-behaller-du-din-koncentrationsformaga">Anders Hansen, Svenska Dagbladet, 2024</a>
+    <p>Även en avisering som du inte bryr dig om kan bryta koncentrationen. I ett experiment klarade sig människor sämre på en uppgift som krävde uppmärksamhet när telefonen surrade eller ringde, även om de aldrig tog upp den.</p>
+    <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart med flera, Journal of Experimental Psychology: Human Perception and Performance, 2015</a>
+  </div>
+</section>
+
+<section class="focus evidence" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="eyebrow">Färre avbrott</p>
+    <h2 id="access-title">Om notiserna får vänta</h2>
+    <p>I ett fältexperiment med 237 deltagare fick en grupp sina notiser i tre omgångar om dagen. <strong>De upplevde att de var mer uppmärksamma och mindre stressade.</strong> De beskrev också bättre humör och större kontroll över hur de använde telefonen.</p>
+    <a class="src" href="https://doi.org/10.1016/j.chb.2019.07.016">Fitz med flera, Computers in Human Behavior, 2019</a>
+    <p>I en annan, randomiserad studie stängdes internet på mobilen av i två veckor. Det gick fortfarande att ringa, skicka sms och använda internet på datorn. Deltagarna blev i genomsnitt bättre på att hålla kvar uppmärksamheten i ett test. De rapporterade också bättre psykisk hälsa och ökat välbefinnande.</p>
+    <a class="src" href="https://doi.org/10.1093/pnasnexus/pgaf017">Castelo med flera, PNAS Nexus, 2025</a>
+  </div>
+</section>
+
+<section class="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <p class="eyebrow">Koncentration och flow</p>
+    <h2 id="focus-title">Tid att tänka färdigt</h2>
+    <p>I boken Deep Work beskriver Cal Newport hur vi kan ta oss an svåra uppgifter genom att ägna dem vår fulla uppmärksamhet, utan avbrott.</p>
+    <p>Först får du läsa samma stycke flera gånger. Sedan faller bitarna på plats. Ibland blir du så uppslukad att du glömmer både tid och rum. Det är så flow kan kännas.</p>
+    <a class="src" href="https://calnewport.com/writing/">Cal Newport, Deep Work, 2016</a>
+    <details>
+      <summary>Forskning om arbetsro</summary>
+      <p>I en genomgång av 94 studier fann Gollwitzer och Sheeran att det blev lättare att nå ett mål om man i förväg bestämde hur man skulle agera i en viss situation.</p>
+      <a class="src" href="https://doi.org/10.1016/S0065-2601(06)38002-1">Gollwitzer och Sheeran, Advances in Experimental Social Psychology, 2006</a>
+      <p>Fyra studier visade att en kort plan för hur man skulle återuppta arbetet gjorde det lättare att koncentrera sig på nästa uppgift under tidspress.</p>
+      <a class="src" href="https://doi.org/10.1287/orsc.2017.1184">Leroy och Glomb, Organization Science, 2018</a>
+      <p>I en studie med 124 vuxna upplevde deltagarna mindre stress den vecka de läste mejl högst tre gånger om dagen än när de fick läsa mejl så ofta de ville.</p>
+      <a class="src" href="https://doi.org/10.1016/j.chb.2014.11.005">Kushlev och Dunn, Computers in Human Behavior, 2015</a>
+    </details>
+  </div>
+</section>
+
+<section class="turn" aria-labelledby="willpower">
+  <div class="wrap">
+    <h2 id="willpower">Viljestyrka räcker inte.</h2>
+    <p>När nästa avsnitt börjar spela vid midnatt behöver du bestämma dig igen. Ska du stänga av nu? Du är trött, och för den som säljer reklam finns det pengar att tjäna på att du stannar kvar.</p>
+    <p>I Odysséen vill Odysseus höra sirenernas sång. Han vet också att han kommer att vilja följa den. Innan skeppet når fram ber han därför besättningen att binda honom vid masten.</p>
+    <p class="punch">Med Extra Blocker kan du bestämma mitt på dagen vilka webbplatser som ska vara stängda när det är dags att sova.</p>
+  </div>
+</section>
+
+<section tabindex="-1" class="story" id="a-night" aria-labelledby="story">
+  <div class="wrap">
+    <h2 id="story">En natt med Extra Blocker</h2>
+    <div class="step">
+      <div class="step-text">
+        <p class="kicker">På dagen</p>
+        <h3>Ett schema för hela veckan</h3>
+        <p>Lägg dem i en lista och markera nätterna i veckoschemat. Här gäller samma tider varje natt, från 22.00 till 06.00. På Mac kan du också lägga till appar. Du får en varning fem minuter innan de stängs.</p>
+      </div>
+      <a class="screenshot" data-replay="Spela igen" href="../images/app/sv-schedule.png?v=64e448639d6a" aria-label="Förstora skärmbilden. Appen Extra Blocker med en lista som blockerar på nätterna 22:00 → 06:00"><img src="../images/app/sv-schedule.png?v=64e448639d6a" alt="Appen Extra Blocker med en lista som blockerar på nätterna 22:00 → 06:00" width="3240" height="1980" loading="lazy">
+  <div class="film film-schedule" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Översikt</span>
+      <span>DNS-skydd</span>
+      <small>Listor</small>
+      <span>Evening scroll</span><span>Workday</span><span>Natt</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Natt</strong>
+    <div class="film-tabs"><span>Webbplatser</span><span>Appar</span><b>Schema</b></div>
+    <div class="film-week" dir="ltr">
+      <div><small>20</small><small>22</small><small>00</small><small>02</small><small>04</small><small>06</small><small>08</small></div>
+      <span style="--column:0"><small>Mån</small><i></i></span><span style="--column:1"><small>Tis</small><i></i></span><span style="--column:2"><small>Ons</small><i></i></span><span style="--column:3"><small>Tor</small><i></i></span><span style="--column:4"><small>Fre</small><i></i></span><span style="--column:5"><small>Lör</small><i></i></span><span style="--column:6"><small>Sön</small><i></i></span>
+      <svg viewBox="0 0 24 24"><path d="M3 2L22 14L13 15L9 23Z" fill="white" stroke="#142639" stroke-width="1.5"/></svg>
+    </div>
+    <div class="film-hours" dir="ltr">22:00 → 06:00</div>
+    </div>
+  </div></a>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Spela igen" href="../images/app/sv-padlock.png?v=af8a2a71c3a3" aria-label="Förstora skärmbilden. Listan Evening scroll med youtube.com, tiktok.com och reddit.com"><img src="../images/app/sv-padlock.png?v=af8a2a71c3a3" alt="Listan Evening scroll med youtube.com, tiktok.com och reddit.com" width="3240" height="1980" loading="lazy">
+  <div class="film film-padlock" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Översikt</span>
+      <span>DNS-skydd</span>
+      <small>Listor</small>
+      <span>Evening scroll</span><span>Workday</span><span>Natt</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Evening scroll</strong>
+    <div class="film-tabs"><b>Webbplatser</b><span>Appar</span><span>Schema</span></div>
+    <div class="film-field"><bdi class="film-type">reddit.com</bdi><b>Blockera</b></div>
+    <div class="film-row">youtube.com</div><div class="film-row">tiktok.com</div>
+    <div class="film-row film-add">reddit.com</div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">På kvällen</p>
+        <h3>Så fungerar låset</h3>
+        <p>Du kan alltid lägga till en webbplats. För att ta bort en blockering behöver en administratör låsa upp listan. Efter 15 minuter låses den igen.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Spela igen" href="../images/app/sv-evening.png?v=c6ab2e1f3137" aria-label="Förstora skärmbilden. Översikten klockan 01.20 med tre listor, där två blockerar"><img src="../images/app/sv-evening.png?v=c6ab2e1f3137" alt="Översikten klockan 01.20 med tre listor, där två blockerar" width="3240" height="1980" loading="lazy">
+  <div class="film film-evening" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Översikt</span>
+      <span>DNS-skydd</span>
+      <small>Listor</small>
+      <span>Evening scroll</span><span>Workday</span><span>Natt</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>Översikt</strong>
+    <div class="film-field"><bdi class="film-type">youtube.com</bdi><small dir="ltr">⌘ F</small></div>
+    <div class="film-result">youtube.com är blockerad av Natt<br><b>Blockerar nu, släpper kl 06:00</b></div>
+    <div class="film-row">Natt<b>Blockerar nu</b></div>
+    <div class="film-row">Workday<b>Öppen nu</b></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Klockan 01:20</p>
+        <h3>Allt som håller dig vaken är stängt.</h3>
+        <p>Skriv in en webbplats så ser du vilka listor som blockerar den och när den öppnar igen, även om flera scheman överlappar.</p>
+      </div>
+    </div>
+    <div class="step">
+      <a class="screenshot" data-replay="Spela igen" href="../images/app/sv-protection.png?v=ec50e40843f6" aria-label="Förstora skärmbilden. Sidan DNS-skydd med skydden och listan med DNS-tjänster"><img src="../images/app/sv-protection.png?v=ec50e40843f6" alt="Sidan DNS-skydd med skydden och listan med DNS-tjänster" width="3240" height="1980" loading="lazy">
+  <div class="film film-protection" aria-hidden="true">
+    <div class="film-bar"><i></i><i></i><i></i><b>Extra Blocker</b></div>
+    <div class="film-side">
+      <span>Översikt</span>
+      <span>DNS-skydd</span>
+      <small>Listor</small>
+      <span>Evening scroll</span><span>Workday</span><span>Natt</span>
+    </div>
+    <div class="film-body">
+      <svg class="film-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/>
+      </svg>
+      <strong>DNS-skydd</strong>
+    <div class="film-check"><i>✓</i>Datorns DNS går via Extra Blocker</div>
+    <div class="film-hint">Krypterad DNS som annars kunde gå förbi Extra Blocker. Blockeras dygnet runt.</div>
+    <div class="film-row">dns.google<i>✓</i></div>
+    <div class="film-row">cloudflare-dns.com<i>✓</i></div>
+    <div class="film-row">quad9.net<i>✓</i></div>
+    </div>
+  </div></a>
+      <div class="step-text">
+        <p class="kicker">Hela natten</p>
+        <h3>Samma regler i alla webbläsare</h3>
+        <p>Reglerna gäller på hela datorn, även när du öppnar en länk inuti en annan app. Vissa webbläsare kan använda egna DNS-tjänster för att slå upp en adress. Extra Blocker blockerar kända sådana tjänster dygnet runt.</p>
+      </div>
+    </div>
+    <p class="morning"><span>06:00</span> Listorna släpper av sig själva. Du har sovit.</p>
+    <div class="setup" id="accounts">
+      <p class="kicker">Före första natten</p>
+      <h3>Två konton på samma dator</h3>
+      <p>Extra Blocker är utformat för att användas med två användarkonton. Ett vanligt konto för vardagen och ett administratörskonto med ett långt lösenord som du inte kan utantill.</p>
+      <ol>
+        <li><b>Ett vanligt konto.</b> Använd det när du arbetar, studerar och surfar. Du kan alltid lägga till nya blockeringar, men du kan inte ta bort dem eller ändra schemat utan administratörens lösenord.</li>
+        <li><b>Ett administratörskonto.</b> Använd ett långt, slumpmässigt genererat lösenord som du inte kan memorera. Det behövs för att ändra scheman, ta bort blockeringar och avinstallera Extra Blocker.</li>
+        <li><b>Förvara lösenordet utom räckhåll på natten.</b> Du kan till exempel skicka det till dig själv via en meddelandetjänst som du blockerar större delen av veckan, skriva det på en lapp och lägga den på vinden eller mejla det till en förälder eller vän du litar på.</li>
+      </ol>
+      <p><a href="documentation.html#padlock">Mer om låset</a></p>
+    </div>
+  </div>
+</section>
+
+<section tabindex="-1" id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <p class="eyebrow">Börja i kväll</p>
+    <h2 id="install-title">Installera Extra Blocker</h2>
+
+    <div class="tabs" role="tablist" aria-label="Din enhet">
+      <button type="button" role="tab" id="tab-mac" aria-controls="mac" aria-selected="true">Mac</button>
+      <button type="button" role="tab" id="tab-windows" aria-controls="windows" aria-selected="false" tabindex="-1">Windows</button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="linux" aria-selected="false" tabindex="-1">Linux</button>
+      <button type="button" role="tab" id="tab-mobile" aria-controls="mobile" aria-selected="false" tabindex="-1">Mobil</button>
+    </div>
+
+    <div class="panel on" id="mac" role="tabpanel" aria-labelledby="tab-mac">
+      <h3 class="nojs">Mac</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-macos.pkg">Ladda ner för Mac</a><small>macOS 12 eller senare</small></p>
+      </div>
+      <p>Dubbelklicka på filen när den har laddats ner. macOS stoppar den första gången, eftersom den inte är signerad av Apple. Öppna då Systeminställningar, Integritet och säkerhet och klicka på Öppna ändå.</p>
+      <p class="or"><span>eller</span></p>
+      <h3>Installera med en rad</h3>
+      <ol class="steps">
+        <li>Tryck på ⌘ och mellanslag, skriv <b>Terminal</b> och tryck på retur.</li>
+        <li>Kopiera raden, klistra in den med ⌘ V och tryck på retur.</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang sv</code><button class="copy" type="button" data-copied="Kopierat" data-selected="Markerad">Kopiera</button></div>
+      <p>Du får se vad som ska göras innan något ändras. Lösenordet syns inte när du skriver det. Det är som det ska.</p>
+    </div>
+
+    <div class="panel" id="windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3 class="nojs">Windows</h3>
+      <div class="get">
+        <img src="../icon-192.png" alt="" width="76" height="76">
+        <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-windows-amd64.zip">Ladda ner för Windows</a><small>Windows 10 eller 11 med 64 bitar</small></p>
+      </div>
+      <p>Packa upp hela mappen och dubbelklicka på Install.cmd. Om Windows varnar kan du välja att köra ändå.</p>
+      <p class="or"><span>eller</span></p>
+      <h3>Installera med en rad</h3>
+      <ol class="steps">
+        <li>Öppna Start, skriv <b>PowerShell</b> och tryck på Enter.</li>
+        <li>Kopiera raden, klistra in den med Ctrl V och tryck på Enter.</li>
+      </ol>
+      <div class="cmd"><code>iex "&amp; { $(irm https://raw.githubusercontent.com/3h4/extrablocker/main/install.ps1) } -Lang sv"</code><button class="copy" type="button" data-copied="Kopierat" data-selected="Markerad">Kopiera</button></div>
+      <p>Windows frågar efter en administratör. Sedan får du se vad som ska göras, och inget ändras förrän du svarar j.</p>
+    </div>
+
+    <div class="panel" id="linux" role="tabpanel" aria-labelledby="tab-linux">
+      <h3 class="nojs">Linux</h3>
+      <div class="tabs" role="tablist" aria-label="Linuxdistribution">
+        <button type="button" role="tab" id="tab-ubuntu" aria-controls="ubuntu" aria-selected="true">Ubuntu, Debian, Mint</button>
+        <button type="button" role="tab" id="tab-fedora" aria-controls="fedora" aria-selected="false" tabindex="-1">Fedora</button>
+        <button type="button" role="tab" id="tab-arch" aria-controls="arch" aria-selected="false" tabindex="-1">Arch och andra</button>
+      </div>
+      <div class="panel on" id="ubuntu" role="tabpanel" aria-labelledby="tab-ubuntu">
+        <h4 class="nojs">Ubuntu, Debian, Mint</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.deb">Ladda ner för Linux</a><small>Ubuntu 24.04, Debian 13, Linux Mint 22 eller senare, 64-bitars</small></p>
+        </div>
+        <p>Öppna filen och klicka på Installera. Öppna sedan Extra Blocker från programmenyn.</p>
+        <p class="or"><span>eller</span></p>
+      </div>
+      <div class="panel" id="fedora" role="tabpanel" aria-labelledby="tab-fedora">
+        <h4 class="nojs">Fedora</h4>
+        <div class="get">
+          <img src="../icon-192.png" alt="" width="76" height="76">
+          <p><a class="btn" href="https://github.com/3h4/extrablocker/releases/download/v0.1.0/ExtraBlocker-0.1.0-linux.rpm">Ladda ner för Linux</a><small>Fedora 45 eller senare, 64-bitars</small></p>
+        </div>
+        <p>Öppna filen och klicka på Installera. Öppna sedan Extra Blocker från programmenyn.</p>
+        <p class="or"><span>eller</span></p>
+      </div>
+      <div class="panel" id="arch" role="tabpanel" aria-labelledby="tab-arch">
+        <h4 class="nojs">Arch och andra</h4>
+        <p>Använd raden nedan. Den fungerar på Arch, Manjaro och andra system med systemd och nftables.</p>
+      </div>
+      <h3>Installera med en rad</h3>
+      <ol class="steps">
+        <li>Öppna en <b>terminal</b>, ofta med Ctrl, Alt och T.</li>
+        <li>Kopiera raden, klistra in den med Ctrl, Skift och V och tryck på Enter.</li>
+      </ol>
+      <div class="cmd"><code>curl -fsSL https://raw.githubusercontent.com/3h4/extrablocker/main/install.sh | sh -s -- --lang sv</code><button class="copy" type="button" data-copied="Kopierat" data-selected="Markerad">Kopiera</button></div>
+      <p>Du får se vad som ska göras innan något ändras. Lösenordet syns inte när du skriver det. Det är som det ska.</p>
+    </div>
+
+    <div class="panel" id="mobile" role="tabpanel" aria-labelledby="tab-mobile">
+      <h3 class="nojs">Mobil</h3>
+      <p>Extra Blocker är gjord för datorn. Så här kan du göra på mobilen.</p>
+      <h3>Android</h3>
+      <p>På Android rekommenderas Lock Me Out, som låser appar och webbplatser.</p>
+      <div class="get">
+        <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.teqtic.lockmeout">Lock Me Out på Google Play</a><small>Gratis, med köp i appen. En fristående app från TEQTIC.</small></p>
+      </div>
+      <h3>iPhone</h3>
+      <p>Där finns ingen lika sträng spärr. Med Skärmtid kan du sätta gränser, men du kan också ta bort dem själv.</p>
+    </div>
+
+    <p class="more"><a href="documentation.html#pause-blocking">Pausa blockeringen</a></p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><img src="../icon.png" alt="" width="22" height="22">Extra Blocker</a>
+    <nav aria-label="Länkar">
+      <a href="documentation.html">Dokumentation</a>
+      <a href="https://github.com/3h4/extrablocker">GitHub</a>
+      <a href="https://github.com/3h4/extrablocker/releases">Versioner</a>
+      <a href="https://github.com/3h4/extrablocker/blob/main/LICENSE">Licens</a>
+    </nav>
+    <p>Fri programvara under MIT-licensen.</p>
+    <small>Bilderna av jorden kommer från NASA Earth Observatory. <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/">Blue Marble</a>, <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble</a> och <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/">moln</a>.</small>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Skärmbild av appen">
+  <div class="viewer-actions">
+    <button type="button" id="zoom" data-fit="Anpassa till skärmen">Zooma in</button>
+    <button type="button" id="dismiss" autofocus>Stäng</button>
+  </div>
+  <div class="viewer-image"><img alt=""></div>
+</dialog>
+</body>
+</html>

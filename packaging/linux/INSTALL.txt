@@ -1,0 +1,31 @@
+Extra Blocker for Linux
+
+Install
+  sh install.sh --plan    shows what will happen and changes nothing
+  sh install.sh           installs, asks for sudo and then once more
+
+  The installer speaks the language of the computer. --lang de chooses
+  another, such as sh install.sh --lang de.
+
+What is installed
+  extrablocker, extrablockerd and the app in /usr/local/bin, and the app in the
+  menu of programs. The app is left out where WebKitGTK 4.1 is missing.
+  The service extrablocker.service (systemd). Once its resolver has answered a
+  health check, nftables sends all DNS from accounts other than root to it.
+  Nothing in systemd-resolved, NetworkManager or resolv.conf is changed.
+  Policy files that turn off secure DNS in Chrome, Chromium, Edge, Brave and
+  Firefox. A policy file that is already there is left alone.
+
+Needs systemd and nftables.
+
+If something goes wrong
+  sudo extrablocker stop
+  It gives the DNS back at once, even when the installation is broken.
+
+Uninstall
+  sudo extrablocker uninstall
+
+In the terminal, extrablocker on its own opens a menu.
+
+The blocking has been tried on Ubuntu, Debian and Fedora, in containers. The app has
+started on those and on Arch.

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<style>
+body { font: 13px -apple-system, Helvetica, sans-serif; line-height: 1.45; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+li { margin: 4px 0; }
+code { font: 12px Menlo, monospace; }
+</style>
+</head>
+<body>
+<h2>Extra Blocker</h2>
+<p>Extra Blocker は、あなたのスケジュールに従ってコンピュータ全体でウェブサイトをブロックします。ほかのアプリに組み込まれたブラウザでも同じです。</p>
+<p>インストールすると次のことが起こります:</p>
+<ul>
+<li>プログラム <code>extrablocker</code> と <code>extrablockerd</code> は /usr/local/bin に、アプリは「アプリケーション」に入ります。</li>
+<li>サービスが起動してコンピュータの DNS になりますが、ヘルスチェックに答えてからです。古い DNS 設定は先に保存されます。</li>
+<li>ブラウザのセキュア DNS をオフにするプロファイルが開きます。システム設定の「プライバシーとセキュリティ」の「プロファイル」、新しい macOS では「一般」の「デバイス管理」で承認してください。</li>
+<li>リストのアプリは、リストが始まると終了されます。保存する時間があるよう、5分前に通知が届きます。</li>
+</ul>
+<p>問題が起きたら、インストールが壊れていても、このコマンドですぐに DNS が元に戻ります:</p>
+<p dir="ltr"><code>sudo extrablocker stop</code></p>
+</body>
+</html>
